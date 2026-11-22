@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -141,7 +141,7 @@
         "name": "hosszú hüvelykujj-távolító izom",
         "origin": "Az ulna, a radius és a membrana interossea hátsó felszíne.",
         "insertion": "Az első os metacarpi basisának lateralis oldala.",
-        "innervation": "N. interosseus posterior (a n. radialis ramus profundusa, C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (a n. radialis ramus profundusa, C7–C8).",
         "action": "Távolítja és feszíti a hüvelykujjat az articulatio carpometacarpalisban; segíti a csukló távolítását."
       }
     },
@@ -365,7 +365,7 @@
         "name": "az alkar elülső rekeszének mély izmai",
         "origin": "Az ulna, a radius és a membrana interossea elülső felszíne.",
         "insertion": "Az ujjak és a hüvelykujj phalanx distalisai; a radius distalis része (m. pronator quadratus).",
-        "innervation": "N. interosseus anterior (a n. medianus ága); a m. flexor digitorum profundus medialis felét a n. ulnaris látja el.",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága); a m. flexor digitorum profundus medialis felét a n. ulnaris látja el.",
         "action": "Hajlítják az ujjakat és a hüvelykujjat minden ízületükben; befelé forgatják (pronálják) az alkart."
       }
     },
@@ -381,7 +381,7 @@
         "name": "az alkar hátsó rekeszének mély izmai",
         "origin": "Az ulna, a radius és a membrana interossea hátsó felszíne; a m. supinator az epicondylus lateralisról is ered.",
         "insertion": "A hüvelykujj os metacarpije és phalanxai, a mutatóujj dorsalis aponeurosisa és a radius proximalis része (m. supinator).",
-        "innervation": "N. interosseus posterior (a n. radialis ramus profundusa).",
+        "innervation": "N. interosseus antebrachii posterior (a n. radialis ramus profundusa).",
         "action": "Feszítik és távolítják a hüvelykujjat, feszítik a mutatóujjat, és kifelé forgatják (szupinálják) az alkart."
       }
     },
@@ -493,7 +493,7 @@
         "name": "singoldali csuklófeszítő",
         "origin": "A humerus epicondylus lateralisa és az ulna margo posteriorja.",
         "insertion": "Az ötödik os metacarpi basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti és közelíti a csuklót."
       }
     },
@@ -509,7 +509,7 @@
         "name": "kisujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A kisujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a kisujjat."
       }
     },
@@ -525,7 +525,7 @@
         "name": "közös ujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak dorsalis aponeurosisai.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti az ujjakat a metacarpophalangealis és interphalangealis ízületekben; segíti a csukló feszítését."
       }
     },
@@ -589,7 +589,7 @@
         "name": "mutatóujj-feszítő izom",
         "origin": "Az ulna distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A mutatóujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Önállóan feszíti a mutatóujjat, például mutatáskor; segíti a csukló feszítését."
       }
     },
@@ -605,7 +605,7 @@
         "name": "rövid hüvelykujj-feszítő izom",
         "origin": "A radius distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx proximalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat az articulatio metacarpophalangeában és az articulatio carpometacarpalisban."
       }
     },
@@ -621,7 +621,7 @@
         "name": "hosszú hüvelykujj-feszítő izom",
         "origin": "Az ulna hátsó felszínének középső harmada és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat minden ízületében."
       }
     },
@@ -1021,7 +1021,7 @@
         "name": "mély ujjhajlító izom",
         "origin": "Az ulna elülső és medialis felszínének felső háromnegyede és a membrana interossea.",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak phalanx distalisainak basisa.",
-        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus anterior (a n. medianus ága). C8–Th1.",
+        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus antebrachii anterior (a n. medianus ága). C8–Th1.",
         "action": "Hajlítja a distalis interphalangealis ízületeket; segíti a többi ujjízület és a csukló hajlítását."
       }
     },
@@ -1085,7 +1085,7 @@
         "name": "hosszú hüvelykujj-hajlító izom",
         "origin": "A radius elülső felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C7–C8).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C7–C8).",
         "action": "Hajlítja a hüvelykujjat minden ízületében."
       }
     },
@@ -1725,7 +1725,7 @@
         "name": "bal oldali hosszú hüvelykujj-távolító izom",
         "origin": "Az ulna, a radius és a membrana interossea hátsó felszíne.",
         "insertion": "Az első os metacarpi basisának lateralis oldala.",
-        "innervation": "N. interosseus posterior (a n. radialis ramus profundusa, C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (a n. radialis ramus profundusa, C7–C8).",
         "action": "Távolítja és feszíti a hüvelykujjat az articulatio carpometacarpalisban; segíti a csukló távolítását."
       }
     },
@@ -1949,7 +1949,7 @@
         "name": "bal oldali singoldali csuklófeszítő",
         "origin": "A humerus epicondylus lateralisa és az ulna margo posteriorja.",
         "insertion": "Az ötödik os metacarpi basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti és közelíti a csuklót."
       }
     },
@@ -1965,7 +1965,7 @@
         "name": "bal oldali kisujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A kisujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a kisujjat."
       }
     },
@@ -1981,7 +1981,7 @@
         "name": "bal oldali közös ujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak dorsalis aponeurosisai.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti az ujjakat a metacarpophalangealis és interphalangealis ízületekben; segíti a csukló feszítését."
       }
     },
@@ -2045,7 +2045,7 @@
         "name": "bal oldali mutatóujj-feszítő izom",
         "origin": "Az ulna distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A mutatóujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Önállóan feszíti a mutatóujjat, például mutatáskor; segíti a csukló feszítését."
       }
     },
@@ -2061,7 +2061,7 @@
         "name": "bal oldali rövid hüvelykujj-feszítő izom",
         "origin": "A radius distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx proximalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat az articulatio metacarpophalangeában és az articulatio carpometacarpalisban."
       }
     },
@@ -2077,7 +2077,7 @@
         "name": "bal oldali hosszú hüvelykujj-feszítő izom",
         "origin": "Az ulna hátsó felszínének középső harmada és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat minden ízületében."
       }
     },
@@ -2221,7 +2221,7 @@
         "name": "bal oldali mély ujjhajlító izom",
         "origin": "Az ulna elülső és medialis felszínének felső háromnegyede és a membrana interossea.",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak phalanx distalisainak basisa.",
-        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus anterior (a n. medianus ága). C8–Th1.",
+        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus antebrachii anterior (a n. medianus ága). C8–Th1.",
         "action": "Hajlítja a distalis interphalangealis ízületeket; segíti a többi ujjízület és a csukló hajlítását."
       }
     },
@@ -2285,7 +2285,7 @@
         "name": "bal oldali hosszú hüvelykujj-hajlító izom",
         "origin": "A radius elülső felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C7–C8).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C7–C8).",
         "action": "Hajlítja a hüvelykujjat minden ízületében."
       }
     },
@@ -2950,14 +2950,14 @@
       "en": {
         "origin": "Ribs 3–5, near their costal cartilages.",
         "insertion": "Coracoid process of the scapula.",
-        "innervation": "Medial pectoral nerve (C8–T1).",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
         "action": "Steadies the scapula by drawing it forward and down against the chest wall; raises the ribs in forced breathing in."
       },
       "hu": {
         "name": "bal oldali kis mellizom",
         "origin": "A 3–5. borda, a cartilagines costales közelében.",
         "insertion": "A scapula processus coracoideusa.",
-        "innervation": "N. pectoralis medialis (C8–Th1).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
         "action": "A scapulát előre és lefelé, a mellkasfalhoz húzva rögzíti; erőltetett belégzéskor emeli a bordákat."
       }
     },
@@ -3053,7 +3053,7 @@
         "name": "bal oldali négyszögletes borintóizom",
         "origin": "Az ulna elülső felszínének alsó negyede.",
         "insertion": "A radius elülső felszínének alsó negyede.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C8–Th1).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C8–Th1).",
         "action": "Befelé forgatja (pronálja) az alkart; összetartja a radius és az ulna distalis végét."
       }
     },
@@ -3677,7 +3677,7 @@
         "name": "bal oldali szájpadvitorla-feszítő izom",
         "origin": "Az os sphenoidale fossa scaphoideája és spina ossis sphenoidalisa, valamint a tuba auditiva porca.",
         "insertion": "Aponeurosis palatina, miután ina a hamulus pterygoideus körül megtört.",
-        "innervation": "N. musculi pterygoidei medialis (V3).",
+        "innervation": "N. pterygoideus medialis (V3).",
         "action": "Megfeszíti a palatum mollét; nyeléskor és ásításkor megnyitja a tuba auditivát."
       }
     },
@@ -3687,14 +3687,14 @@
         "origin": "Back of the inferior angle of the scapula.",
         "insertion": "Medial lip of the intertubercular sulcus of the humerus.",
         "innervation": "Lower subscapular nerve (C5–C6).",
-        "action": "Adducts and medially rotates the arm."
+        "action": "Adducts, extends and medially rotates the arm."
       },
       "hu": {
         "name": "bal oldali nagy görgetegizom",
         "origin": "A scapula angulus inferiorjának hátsó felszíne.",
         "insertion": "A humerus crista tuberculi minorisa (a sulcus intertubercularis medialis ajka).",
         "innervation": "N. subscapularis inferior (C5–C6).",
-        "action": "Közelíti és befelé forgatja a kart."
+        "action": "Közelíti, hátraemeli és befelé forgatja a kart."
       }
     },
     "left_teres_minor": {
@@ -4342,14 +4342,14 @@
       "en": {
         "origin": "Ribs 3–5, near their costal cartilages.",
         "insertion": "Coracoid process of the scapula.",
-        "innervation": "Medial pectoral nerve (C8–T1).",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
         "action": "Steadies the scapula by drawing it forward and down against the chest wall; raises the ribs in forced breathing in."
       },
       "hu": {
         "name": "kis mellizom",
         "origin": "A 3–5. borda, a cartilagines costales közelében.",
         "insertion": "A scapula processus coracoideusa.",
-        "innervation": "N. pectoralis medialis (C8–Th1).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
         "action": "A scapulát előre és lefelé, a mellkasfalhoz húzva rögzíti; erőltetett belégzéskor emeli a bordákat."
       }
     },
@@ -4509,7 +4509,7 @@
         "name": "négyszögletes borintóizom",
         "origin": "Az ulna elülső felszínének alsó negyede.",
         "insertion": "A radius elülső felszínének alsó negyede.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C8–Th1).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C8–Th1).",
         "action": "Befelé forgatja (pronálja) az alkart; összetartja a radius és az ulna distalis végét."
       }
     },
@@ -4685,7 +4685,7 @@
         "name": "jobb oldali hosszú hüvelykujj-távolító izom",
         "origin": "Az ulna, a radius és a membrana interossea hátsó felszíne.",
         "insertion": "Az első os metacarpi basisának lateralis oldala.",
-        "innervation": "N. interosseus posterior (a n. radialis ramus profundusa, C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (a n. radialis ramus profundusa, C7–C8).",
         "action": "Távolítja és feszíti a hüvelykujjat az articulatio carpometacarpalisban; segíti a csukló távolítását."
       }
     },
@@ -4909,7 +4909,7 @@
         "name": "jobb oldali singoldali csuklófeszítő",
         "origin": "A humerus epicondylus lateralisa és az ulna margo posteriorja.",
         "insertion": "Az ötödik os metacarpi basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti és közelíti a csuklót."
       }
     },
@@ -4925,7 +4925,7 @@
         "name": "jobb oldali kisujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A kisujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a kisujjat."
       }
     },
@@ -4941,7 +4941,7 @@
         "name": "jobb oldali közös ujjfeszítő izom",
         "origin": "A humerus epicondylus lateralisa (közös extensor ín).",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak dorsalis aponeurosisai.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti az ujjakat a metacarpophalangealis és interphalangealis ízületekben; segíti a csukló feszítését."
       }
     },
@@ -5005,7 +5005,7 @@
         "name": "jobb oldali mutatóujj-feszítő izom",
         "origin": "Az ulna distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A mutatóujj dorsalis aponeurosisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Önállóan feszíti a mutatóujjat, például mutatáskor; segíti a csukló feszítését."
       }
     },
@@ -5021,7 +5021,7 @@
         "name": "jobb oldali rövid hüvelykujj-feszítő izom",
         "origin": "A radius distalis részének hátsó felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx proximalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat az articulatio metacarpophalangeában és az articulatio carpometacarpalisban."
       }
     },
@@ -5037,7 +5037,7 @@
         "name": "jobb oldali hosszú hüvelykujj-feszítő izom",
         "origin": "Az ulna hátsó felszínének középső harmada és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus posterior (C7–C8).",
+        "innervation": "N. interosseus antebrachii posterior (C7–C8).",
         "action": "Feszíti a hüvelykujjat minden ízületében."
       }
     },
@@ -5181,7 +5181,7 @@
         "name": "jobb oldali mély ujjhajlító izom",
         "origin": "Az ulna elülső és medialis felszínének felső háromnegyede és a membrana interossea.",
         "insertion": "A mutatóujjtól a kisujjig terjedő ujjak phalanx distalisainak basisa.",
-        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus anterior (a n. medianus ága). C8–Th1.",
+        "innervation": "Medialis rész: n. ulnaris. Lateralis rész: n. interosseus antebrachii anterior (a n. medianus ága). C8–Th1.",
         "action": "Hajlítja a distalis interphalangealis ízületeket; segíti a többi ujjízület és a csukló hajlítását."
       }
     },
@@ -5245,7 +5245,7 @@
         "name": "jobb oldali hosszú hüvelykujj-hajlító izom",
         "origin": "A radius elülső felszíne és a membrana interossea.",
         "insertion": "A hüvelykujj phalanx distalisának basisa.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C7–C8).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C7–C8).",
         "action": "Hajlítja a hüvelykujjat minden ízületében."
       }
     },
@@ -5910,14 +5910,14 @@
       "en": {
         "origin": "Ribs 3–5, near their costal cartilages.",
         "insertion": "Coracoid process of the scapula.",
-        "innervation": "Medial pectoral nerve (C8–T1).",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
         "action": "Steadies the scapula by drawing it forward and down against the chest wall; raises the ribs in forced breathing in."
       },
       "hu": {
         "name": "jobb oldali kis mellizom",
         "origin": "A 3–5. borda, a cartilagines costales közelében.",
         "insertion": "A scapula processus coracoideusa.",
-        "innervation": "N. pectoralis medialis (C8–Th1).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
         "action": "A scapulát előre és lefelé, a mellkasfalhoz húzva rögzíti; erőltetett belégzéskor emeli a bordákat."
       }
     },
@@ -6013,7 +6013,7 @@
         "name": "jobb oldali négyszögletes borintóizom",
         "origin": "Az ulna elülső felszínének alsó negyede.",
         "insertion": "A radius elülső felszínének alsó negyede.",
-        "innervation": "N. interosseus anterior (a n. medianus ága, C8–Th1).",
+        "innervation": "N. interosseus antebrachii anterior (a n. medianus ága, C8–Th1).",
         "action": "Befelé forgatja (pronálja) az alkart; összetartja a radius és az ulna distalis végét."
       }
     },
@@ -6637,7 +6637,7 @@
         "name": "jobb oldali szájpadvitorla-feszítő izom",
         "origin": "Az os sphenoidale fossa scaphoideája és spina ossis sphenoidalisa, valamint a tuba auditiva porca.",
         "insertion": "Aponeurosis palatina, miután ina a hamulus pterygoideus körül megtört.",
-        "innervation": "N. musculi pterygoidei medialis (V3).",
+        "innervation": "N. pterygoideus medialis (V3).",
         "action": "Megfeszíti a palatum mollét; nyeléskor és ásításkor megnyitja a tuba auditivát."
       }
     },
@@ -6647,14 +6647,14 @@
         "origin": "Back of the inferior angle of the scapula.",
         "insertion": "Medial lip of the intertubercular sulcus of the humerus.",
         "innervation": "Lower subscapular nerve (C5–C6).",
-        "action": "Adducts and medially rotates the arm."
+        "action": "Adducts, extends and medially rotates the arm."
       },
       "hu": {
         "name": "jobb oldali nagy görgetegizom",
         "origin": "A scapula angulus inferiorjának hátsó felszíne.",
         "insertion": "A humerus crista tuberculi minorisa (a sulcus intertubercularis medialis ajka).",
         "innervation": "N. subscapularis inferior (C5–C6).",
-        "action": "Közelíti és befelé forgatja a kart."
+        "action": "Közelíti, hátraemeli és befelé forgatja a kart."
       }
     },
     "right_teres_minor": {
@@ -7389,7 +7389,7 @@
         "name": "az alkar hátsó rekeszének felületes izmai",
         "origin": "A humerus epicondylus lateralisa és crista supracondylaris lateralisa.",
         "insertion": "Az ossa metacarpi, az ujjak dorsalis aponeurosisai és a radius distalis része.",
-        "innervation": "A n. radialis és ramus profundusa (n. interosseus posterior).",
+        "innervation": "A n. radialis és ramus profundusa (n. interosseus antebrachii posterior).",
         "action": "Feszítik a csuklót és az ujjakat; a m. brachioradialis hajlítja a könyököt."
       }
     },
@@ -7549,7 +7549,7 @@
         "name": "szájpadvitorla-feszítő izom",
         "origin": "Az os sphenoidale fossa scaphoideája és spina ossis sphenoidalisa, valamint a tuba auditiva porca.",
         "insertion": "Aponeurosis palatina, miután ina a hamulus pterygoideus körül megtört.",
-        "innervation": "N. musculi pterygoidei medialis (V3).",
+        "innervation": "N. pterygoideus medialis (V3).",
         "action": "Megfeszíti a palatum mollét; nyeléskor és ásításkor megnyitja a tuba auditivát."
       }
     },
@@ -7559,14 +7559,14 @@
         "origin": "Back of the inferior angle of the scapula.",
         "insertion": "Medial lip of the intertubercular sulcus of the humerus.",
         "innervation": "Lower subscapular nerve (C5–C6).",
-        "action": "Adducts and medially rotates the arm."
+        "action": "Adducts, extends and medially rotates the arm."
       },
       "hu": {
         "name": "nagy görgetegizom",
         "origin": "A scapula angulus inferiorjának hátsó felszíne.",
         "insertion": "A humerus crista tuberculi minorisa (a sulcus intertubercularis medialis ajka).",
         "innervation": "N. subscapularis inferior (C5–C6).",
-        "action": "Közelíti és befelé forgatja a kart."
+        "action": "Közelíti, hátraemeli és befelé forgatja a kart."
       }
     },
     "teres_minor": {

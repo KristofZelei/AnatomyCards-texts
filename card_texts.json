@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -389,14 +389,14 @@
       "latinName": "Musculi profundi compartimenti posterioris cruris",
       "en": {
         "origin": "Back of the tibia, fibula and interosseous membrane; popliteus from the lateral condyle of the femur.",
-        "insertion": "Plantar surfaces of the toes and tarsal bones; popliteus on the back of the upper tibia.",
+        "insertion": "Distal phalanges of the toes (long flexors), tarsal bones and bases of metatarsals II–IV (tibialis posterior), and back of the upper tibia (popliteus).",
         "innervation": "Tibial nerve (L4–S3).",
         "action": "Plantarflex the ankle, invert the foot and flex the toes; popliteus unlocks the extended knee."
       },
       "hu": {
         "name": "a lábszár hátsó rekeszének mély izmai",
         "origin": "A tibia, a fibula és a membrana interossea hátsó felszíne; a m. popliteus a femur condylus lateralisáról ered.",
-        "insertion": "A lábujjak és az ossa tarsi plantaris felszíne; a m. popliteus a tibia proximalis részének hátsó felszínén.",
+        "insertion": "A lábujjak distalis ujjpercei (hosszú lábujjhajlítók), az ossa tarsi és a II–IV. lábközépcsont basisa (m. tibialis posterior), valamint a tibia proximalis részének hátsó felszíne (m. popliteus).",
         "innervation": "N. tibialis (L4–S3).",
         "action": "Talpi irányba hajlítják a bokát, befelé fordítják (invertálják) a lábat és hajlítják a lábujjakat; a m. popliteus kioldja a feszített térd zárását."
       }
@@ -1060,17 +1060,17 @@
     "flexor_pollicis_brevis": {
       "latinName": "Musculus flexor pollicis brevis",
       "en": {
-        "origin": "Flexor retinaculum and the tubercle of the trapezium.",
-        "insertion": "Lateral side of the base of the proximal phalanx of the thumb.",
-        "innervation": "Recurrent branch of the median nerve; the deep head often by the ulnar nerve (C8–T1).",
-        "action": "Flexes the thumb at the metacarpophalangeal joint."
+        "origin": "Superficial head: distal border of the flexor retinaculum and distal part of the tubercle of the trapezium. Deep head: trapezoid and capitate bones, and palmar ligaments of the distal carpal row. The deep head varies in size and may be absent.",
+        "insertion": "Lateral side of the base of the proximal phalanx of the thumb, via the radial sesamoid bone.",
+        "innervation": "Superficial head: recurrent branch of the median nerve. Deep head: often the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flexes the thumb at the carpometacarpal and metacarpophalangeal joints, aiding opposition and producing medial rotation when continued."
       },
       "hu": {
         "name": "rövid hüvelykujj-hajlító izom",
-        "origin": "Retinaculum musculorum flexorum és a tuberculum ossis trapezii.",
-        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala.",
-        "innervation": "N. medianus ramus recurrens; a caput profundumot gyakran a n. ulnaris látja el (C8–Th1).",
-        "action": "Hajlítja a hüvelykujjat az articulatio metacarpophalangeában."
+        "origin": "Caput superficiale: retinaculum musculorum flexorum distalis széle és az os trapezium tuberculumának distalis része. Caput profundum: os trapezoideum, os capitatum és a distalis kéztőcsontsor tenyéri szalagjai. A caput profundum mérete változó, esetenként hiányzik.",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala, a lateralis sesamcsonton keresztül.",
+        "innervation": "Caput superficiale: n. medianus ramus recurrens. Caput profundum: gyakran a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Hajlítja a hüvelykujjat az articulatio carpometacarpalisban és metacarpophalangeában; segíti a szembehelyezést, folytatott mozgáskor pedig medialisan rotálja a hüvelykujjat."
       }
     },
     "flexor_pollicis_longus": {
@@ -1221,14 +1221,14 @@
       "latinName": "Musculi gluteales",
       "en": {
         "origin": "Outer surface of the ilium, the sacrum and coccyx (gluteal muscles, tensor fasciae latae, piriformis); ischium and obturator membrane (deep lateral rotators).",
-        "insertion": "Iliotibial tract and gluteal tuberosity (gluteus maximus, tensor fasciae latae); greater trochanter and the adjacent femur (the others).",
+        "insertion": "Iliotibial tract (tensor fasciae latae and gluteus maximus), gluteal tuberosity (gluteus maximus), and greater trochanter and adjacent femur (the others).",
         "innervation": "Inferior gluteal nerve (gluteus maximus); superior gluteal nerve (gluteus medius, minimus and tensor fasciae latae); branches of the sacral plexus and the obturator nerve (deep lateral rotators).",
         "action": "Extend, abduct and rotate the hip; keep the pelvis level when standing on one leg; the deep rotators turn the thigh outward and steady the femoral head."
       },
       "hu": {
         "name": "farizmok",
         "origin": "Az os ilium külső felszíne, az os sacrum és az os coccygis (mm. glutei, m. tensor fasciae latae, m. piriformis); az os ischii és a membrana obturatoria (mély kifelé forgatók).",
-        "insertion": "Tractus iliotibialis és tuberositas glutea (m. gluteus maximus, m. tensor fasciae latae); a trochanter major és a szomszédos femur (a többiek).",
+        "insertion": "Tractus iliotibialis (m. tensor fasciae latae és m. gluteus maximus), tuberositas glutea (m. gluteus maximus), valamint a trochanter major és a szomszédos femur (a többiek).",
         "innervation": "N. gluteus inferior (m. gluteus maximus); n. gluteus superior (m. gluteus medius, minimus és m. tensor fasciae latae); a plexus sacralis ágai és a n. obturatorius (mély kifelé forgatók).",
         "action": "Feszítik, távolítják és forgatják a csípőt; egy lábon álláskor vízszintesen tartják a medencét; a mély forgatók kifelé fordítják a combot és rögzítik a caput femorist."
       }
@@ -1460,14 +1460,14 @@
     "infrahyoid_muscle": {
       "latinName": "Musculi infrahyoidei",
       "en": {
-        "origin": "Sternum and clavicle (sternohyoid, sternothyroid), thyroid cartilage (thyrohyoid) and scapula (omohyoid).",
+        "origin": "Posterior manubrium and medial clavicle (sternohyoid), posterior manubrium and first costal cartilage (sternothyroid), thyroid cartilage (thyrohyoid) and scapula (omohyoid).",
         "insertion": "Hyoid bone and thyroid cartilage.",
         "innervation": "Ansa cervicalis (C1–C3); thyrohyoid by C1 fibers via the hypoglossal nerve.",
         "action": "Depress and steady the hyoid and larynx during swallowing and speech."
       },
       "hu": {
         "name": "nyelvcsont alatti izmok",
-        "origin": "Sternum és clavicula (m. sternohyoideus, m. sternothyroideus), cartilago thyroidea (m. thyrohyoideus) és scapula (m. omohyoideus).",
+        "origin": "A manubrium sterni hátsó felszíne és a clavicula medialis vége (m. sternohyoideus), a manubrium sterni hátsó felszíne és az első bordaporc (m. sternothyroideus), a cartilago thyroidea (m. thyrohyoideus) és a scapula (m. omohyoideus).",
         "insertion": "Os hyoideum és cartilago thyroidea.",
         "innervation": "Ansa cervicalis (C1–C3); a m. thyrohyoideust a n. hypoglossusszal futó C1 rostok látják el.",
         "action": "Nyeléskor és beszédkor lehúzzák és rögzítik az os hyoideumot és a larynxot."
@@ -2260,17 +2260,17 @@
     "left_flexor_pollicis_brevis": {
       "latinName": "Musculus flexor pollicis brevis",
       "en": {
-        "origin": "Flexor retinaculum and the tubercle of the trapezium.",
-        "insertion": "Lateral side of the base of the proximal phalanx of the thumb.",
-        "innervation": "Recurrent branch of the median nerve; the deep head often by the ulnar nerve (C8–T1).",
-        "action": "Flexes the thumb at the metacarpophalangeal joint."
+        "origin": "Superficial head: distal border of the flexor retinaculum and distal part of the tubercle of the trapezium. Deep head: trapezoid and capitate bones, and palmar ligaments of the distal carpal row. The deep head varies in size and may be absent.",
+        "insertion": "Lateral side of the base of the proximal phalanx of the thumb, via the radial sesamoid bone.",
+        "innervation": "Superficial head: recurrent branch of the median nerve. Deep head: often the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flexes the thumb at the carpometacarpal and metacarpophalangeal joints, aiding opposition and producing medial rotation when continued."
       },
       "hu": {
         "name": "bal oldali rövid hüvelykujj-hajlító izom",
-        "origin": "Retinaculum musculorum flexorum és a tuberculum ossis trapezii.",
-        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala.",
-        "innervation": "N. medianus ramus recurrens; a caput profundumot gyakran a n. ulnaris látja el (C8–Th1).",
-        "action": "Hajlítja a hüvelykujjat az articulatio metacarpophalangeában."
+        "origin": "Caput superficiale: retinaculum musculorum flexorum distalis széle és az os trapezium tuberculumának distalis része. Caput profundum: os trapezoideum, os capitatum és a distalis kéztőcsontsor tenyéri szalagjai. A caput profundum mérete változó, esetenként hiányzik.",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala, a lateralis sesamcsonton keresztül.",
+        "innervation": "Caput superficiale: n. medianus ramus recurrens. Caput profundum: gyakran a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Hajlítja a hüvelykujjat az articulatio carpometacarpalisban és metacarpophalangeában; segíti a szembehelyezést, folytatott mozgáskor pedig medialisan rotálja a hüvelykujjat."
       }
     },
     "left_flexor_pollicis_longus": {
@@ -4485,14 +4485,14 @@
       "latinName": "Musculi prevertebrales",
       "en": {
         "origin": "Atlas and the transverse processes of C3–C6 (rectus capitis anterior and lateralis, longus capitis); bodies and transverse processes of T12–L5 (psoas major).",
-        "insertion": "Base of the occipital bone (neck muscles); lesser trochanter of the femur (psoas major).",
+        "insertion": "Basilar part of the occipital bone (rectus capitis anterior and longus capitis), jugular process of the occipital bone (rectus capitis lateralis) and lesser trochanter of the femur (psoas major).",
         "innervation": "Anterior rami of C1–C3 (neck muscles) and L1–L3 (psoas major).",
         "action": "Flex the head and upper neck and bend the head to the side; psoas major flexes the thigh at the hip and the lumbar spine."
       },
       "hu": {
         "name": "gerinc előtti izmok",
         "origin": "Az atlas és C3–C6 processus transversusai (m. rectus capitis anterior és lateralis, m. longus capitis); Th12–L5 corpus vertebraei és processus transversusai (m. psoas major).",
-        "insertion": "Az os occipitale pars basilarisa (nyakizmok); a femur trochanter minorja (m. psoas major).",
+        "insertion": "Az os occipitale pars basilarisa (m. rectus capitis anterior, m. longus capitis), az os occipitale processus jugularisa (m. rectus capitis lateralis) és a femur trochanter minorja (m. psoas major).",
         "innervation": "C1–C3 (nyakizmok) és L1–L3 (m. psoas major) rami anteriores.",
         "action": "Előrehajlítják a fejet és a felső nyakat, és oldalra hajlítják a fejet; a m. psoas major hajlítja a combot az articulatio coxaeban és az ágyéki gerincet."
       }
@@ -5220,17 +5220,17 @@
     "right_flexor_pollicis_brevis": {
       "latinName": "Musculus flexor pollicis brevis",
       "en": {
-        "origin": "Flexor retinaculum and the tubercle of the trapezium.",
-        "insertion": "Lateral side of the base of the proximal phalanx of the thumb.",
-        "innervation": "Recurrent branch of the median nerve; the deep head often by the ulnar nerve (C8–T1).",
-        "action": "Flexes the thumb at the metacarpophalangeal joint."
+        "origin": "Superficial head: distal border of the flexor retinaculum and distal part of the tubercle of the trapezium. Deep head: trapezoid and capitate bones, and palmar ligaments of the distal carpal row. The deep head varies in size and may be absent.",
+        "insertion": "Lateral side of the base of the proximal phalanx of the thumb, via the radial sesamoid bone.",
+        "innervation": "Superficial head: recurrent branch of the median nerve. Deep head: often the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flexes the thumb at the carpometacarpal and metacarpophalangeal joints, aiding opposition and producing medial rotation when continued."
       },
       "hu": {
         "name": "jobb oldali rövid hüvelykujj-hajlító izom",
-        "origin": "Retinaculum musculorum flexorum és a tuberculum ossis trapezii.",
-        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala.",
-        "innervation": "N. medianus ramus recurrens; a caput profundumot gyakran a n. ulnaris látja el (C8–Th1).",
-        "action": "Hajlítja a hüvelykujjat az articulatio metacarpophalangeában."
+        "origin": "Caput superficiale: retinaculum musculorum flexorum distalis széle és az os trapezium tuberculumának distalis része. Caput profundum: os trapezoideum, os capitatum és a distalis kéztőcsontsor tenyéri szalagjai. A caput profundum mérete változó, esetenként hiányzik.",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának lateralis oldala, a lateralis sesamcsonton keresztül.",
+        "innervation": "Caput superficiale: n. medianus ramus recurrens. Caput profundum: gyakran a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Hajlítja a hüvelykujjat az articulatio carpometacarpalisban és metacarpophalangeában; segíti a szembehelyezést, folytatott mozgáskor pedig medialisan rotálja a hüvelykujjat."
       }
     },
     "right_flexor_pollicis_longus": {

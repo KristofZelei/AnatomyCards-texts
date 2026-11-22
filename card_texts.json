@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -7839,6 +7839,1462 @@
         "insertion": "A cartilago arytenoidea processus vocalisa.",
         "innervation": "N. laryngeus recurrens (X. agyideg).",
         "action": "A lig. vocale feszességét szabályozza a hangmagasság finom beállításához."
+      }
+    },
+    "pectoralis_major": {
+      "latinName": "Musculus pectoralis major",
+      "en": {
+        "origin": "Medial half of the clavicle (clavicular part); front of the sternum and the upper six costal cartilages (sternocostal part); aponeurosis of the external oblique (abdominal part).",
+        "insertion": "Lateral lip of the intertubercular sulcus (crest of the greater tubercle) of the humerus.",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
+        "action": "Adducts and medially rotates the arm; the clavicular part flexes it, the sternocostal part brings the raised arm back down; with the arm fixed it helps raise the ribs in forced breathing in."
+      },
+      "hu": {
+        "name": "nagy mellizom",
+        "origin": "A clavicula medialis fele (pars clavicularis); a sternum elülső felszíne és a felső hat cartilago costalis (pars sternocostalis); a m. obliquus externus abdominis aponeurosisa (pars abdominalis).",
+        "insertion": "A humerus crista tuberculi majorisa (a sulcus intertubercularis lateralis ajka).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
+        "action": "A kart közelíti és befelé forgatja; a pars clavicularis előre emeli (hajlítja), a pars sternocostalis a felemelt kart visszahozza; rögzített karnál erőltetett belégzéskor emeli a bordákat."
+      }
+    },
+    "right_pectoralis_major": {
+      "latinName": "Musculus pectoralis major",
+      "en": {
+        "origin": "Medial half of the clavicle (clavicular part); front of the sternum and the upper six costal cartilages (sternocostal part); aponeurosis of the external oblique (abdominal part).",
+        "insertion": "Lateral lip of the intertubercular sulcus (crest of the greater tubercle) of the humerus.",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
+        "action": "Adducts and medially rotates the arm; the clavicular part flexes it, the sternocostal part brings the raised arm back down; with the arm fixed it helps raise the ribs in forced breathing in."
+      },
+      "hu": {
+        "name": "jobb oldali nagy mellizom",
+        "origin": "A clavicula medialis fele (pars clavicularis); a sternum elülső felszíne és a felső hat cartilago costalis (pars sternocostalis); a m. obliquus externus abdominis aponeurosisa (pars abdominalis).",
+        "insertion": "A humerus crista tuberculi majorisa (a sulcus intertubercularis lateralis ajka).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
+        "action": "A kart közelíti és befelé forgatja; a pars clavicularis előre emeli (hajlítja), a pars sternocostalis a felemelt kart visszahozza; rögzített karnál erőltetett belégzéskor emeli a bordákat."
+      }
+    },
+    "left_pectoralis_major": {
+      "latinName": "Musculus pectoralis major",
+      "en": {
+        "origin": "Medial half of the clavicle (clavicular part); front of the sternum and the upper six costal cartilages (sternocostal part); aponeurosis of the external oblique (abdominal part).",
+        "insertion": "Lateral lip of the intertubercular sulcus (crest of the greater tubercle) of the humerus.",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1).",
+        "action": "Adducts and medially rotates the arm; the clavicular part flexes it, the sternocostal part brings the raised arm back down; with the arm fixed it helps raise the ribs in forced breathing in."
+      },
+      "hu": {
+        "name": "bal oldali nagy mellizom",
+        "origin": "A clavicula medialis fele (pars clavicularis); a sternum elülső felszíne és a felső hat cartilago costalis (pars sternocostalis); a m. obliquus externus abdominis aponeurosisa (pars abdominalis).",
+        "insertion": "A humerus crista tuberculi majorisa (a sulcus intertubercularis lateralis ajka).",
+        "innervation": "N. pectoralis medialis és n. pectoralis lateralis (C5–Th1).",
+        "action": "A kart közelíti és befelé forgatja; a pars clavicularis előre emeli (hajlítja), a pars sternocostalis a felemelt kart visszahozza; rögzített karnál erőltetett belégzéskor emeli a bordákat."
+      }
+    },
+    "deltoid": {
+      "latinName": "Musculus deltoideus",
+      "en": {
+        "origin": "Lateral third of the clavicle, the acromion and the spine of the scapula.",
+        "insertion": "Deltoid tuberosity of the humerus.",
+        "innervation": "Axillary nerve (C5–C6).",
+        "action": "Abducts the arm beyond the first 15° (acromial part); the clavicular part flexes and medially rotates it, the spinal part extends and laterally rotates it."
+      },
+      "hu": {
+        "name": "deltaizom",
+        "origin": "A clavicula lateralis harmada, az acromion és a spina scapulae.",
+        "insertion": "A humerus tuberositas deltoideája.",
+        "innervation": "N. axillaris (C5–C6).",
+        "action": "Az első 15° után távolítja a kart (pars acromialis); a pars clavicularis hajlítja és befelé forgatja, a pars spinalis feszíti és kifelé forgatja."
+      }
+    },
+    "right_deltoid": {
+      "latinName": "Musculus deltoideus",
+      "en": {
+        "origin": "Lateral third of the clavicle, the acromion and the spine of the scapula.",
+        "insertion": "Deltoid tuberosity of the humerus.",
+        "innervation": "Axillary nerve (C5–C6).",
+        "action": "Abducts the arm beyond the first 15° (acromial part); the clavicular part flexes and medially rotates it, the spinal part extends and laterally rotates it."
+      },
+      "hu": {
+        "name": "jobb oldali deltaizom",
+        "origin": "A clavicula lateralis harmada, az acromion és a spina scapulae.",
+        "insertion": "A humerus tuberositas deltoideája.",
+        "innervation": "N. axillaris (C5–C6).",
+        "action": "Az első 15° után távolítja a kart (pars acromialis); a pars clavicularis hajlítja és befelé forgatja, a pars spinalis feszíti és kifelé forgatja."
+      }
+    },
+    "left_deltoid": {
+      "latinName": "Musculus deltoideus",
+      "en": {
+        "origin": "Lateral third of the clavicle, the acromion and the spine of the scapula.",
+        "insertion": "Deltoid tuberosity of the humerus.",
+        "innervation": "Axillary nerve (C5–C6).",
+        "action": "Abducts the arm beyond the first 15° (acromial part); the clavicular part flexes and medially rotates it, the spinal part extends and laterally rotates it."
+      },
+      "hu": {
+        "name": "bal oldali deltaizom",
+        "origin": "A clavicula lateralis harmada, az acromion és a spina scapulae.",
+        "insertion": "A humerus tuberositas deltoideája.",
+        "innervation": "N. axillaris (C5–C6).",
+        "action": "Az első 15° után távolítja a kart (pars acromialis); a pars clavicularis hajlítja és befelé forgatja, a pars spinalis feszíti és kifelé forgatja."
+      }
+    },
+    "biceps_brachii": {
+      "latinName": "Musculus biceps brachii",
+      "en": {
+        "origin": "Supraglenoid tubercle of the scapula (long head); tip of the coracoid process (short head).",
+        "insertion": "Radial tuberosity, and through the bicipital aponeurosis into the deep fascia of the forearm.",
+        "innervation": "Musculocutaneous nerve (C5–C6).",
+        "action": "Supinates the forearm and flexes the elbow; weakly flexes the arm at the shoulder."
+      },
+      "hu": {
+        "name": "kétfejű karizom",
+        "origin": "A scapula tuberculum supraglenoidaléja (caput longum); a processus coracoideus csúcsa (caput breve).",
+        "insertion": "A tuberositas radii, valamint az aponeurosis bicipitalison keresztül az alkar mély fasciája.",
+        "innervation": "N. musculocutaneus (C5–C6).",
+        "action": "Kifelé forgatja (szupinálja) az alkart és hajlítja a könyököt; a vállízületben gyengén hajlítja a kart."
+      }
+    },
+    "right_biceps_brachii": {
+      "latinName": "Musculus biceps brachii",
+      "en": {
+        "origin": "Supraglenoid tubercle of the scapula (long head); tip of the coracoid process (short head).",
+        "insertion": "Radial tuberosity, and through the bicipital aponeurosis into the deep fascia of the forearm.",
+        "innervation": "Musculocutaneous nerve (C5–C6).",
+        "action": "Supinates the forearm and flexes the elbow; weakly flexes the arm at the shoulder."
+      },
+      "hu": {
+        "name": "jobb oldali kétfejű karizom",
+        "origin": "A scapula tuberculum supraglenoidaléja (caput longum); a processus coracoideus csúcsa (caput breve).",
+        "insertion": "A tuberositas radii, valamint az aponeurosis bicipitalison keresztül az alkar mély fasciája.",
+        "innervation": "N. musculocutaneus (C5–C6).",
+        "action": "Kifelé forgatja (szupinálja) az alkart és hajlítja a könyököt; a vállízületben gyengén hajlítja a kart."
+      }
+    },
+    "left_biceps_brachii": {
+      "latinName": "Musculus biceps brachii",
+      "en": {
+        "origin": "Supraglenoid tubercle of the scapula (long head); tip of the coracoid process (short head).",
+        "insertion": "Radial tuberosity, and through the bicipital aponeurosis into the deep fascia of the forearm.",
+        "innervation": "Musculocutaneous nerve (C5–C6).",
+        "action": "Supinates the forearm and flexes the elbow; weakly flexes the arm at the shoulder."
+      },
+      "hu": {
+        "name": "bal oldali kétfejű karizom",
+        "origin": "A scapula tuberculum supraglenoidaléja (caput longum); a processus coracoideus csúcsa (caput breve).",
+        "insertion": "A tuberositas radii, valamint az aponeurosis bicipitalison keresztül az alkar mély fasciája.",
+        "innervation": "N. musculocutaneus (C5–C6).",
+        "action": "Kifelé forgatja (szupinálja) az alkart és hajlítja a könyököt; a vállízületben gyengén hajlítja a kart."
+      }
+    },
+    "triceps_brachii": {
+      "latinName": "Musculus triceps brachii",
+      "en": {
+        "origin": "Infraglenoid tubercle of the scapula (long head); back of the humerus above the radial groove (lateral head) and below it (medial head).",
+        "insertion": "Olecranon of the ulna.",
+        "innervation": "Radial nerve (C6–C8).",
+        "action": "Extends the elbow; the long head also helps extend and adduct the arm at the shoulder."
+      },
+      "hu": {
+        "name": "háromfejű karizom",
+        "origin": "A scapula tuberculum infraglenoidaléja (caput longum); a humerus hátsó felszíne a sulcus nervi radialis felett (caput laterale) és alatt (caput mediale).",
+        "insertion": "Az ulna olecranonja.",
+        "innervation": "N. radialis (C6–C8).",
+        "action": "Feszíti a könyököt; a caput longum a vállízületben a kar feszítésében és közelítésében is részt vesz."
+      }
+    },
+    "right_triceps_brachii": {
+      "latinName": "Musculus triceps brachii",
+      "en": {
+        "origin": "Infraglenoid tubercle of the scapula (long head); back of the humerus above the radial groove (lateral head) and below it (medial head).",
+        "insertion": "Olecranon of the ulna.",
+        "innervation": "Radial nerve (C6–C8).",
+        "action": "Extends the elbow; the long head also helps extend and adduct the arm at the shoulder."
+      },
+      "hu": {
+        "name": "jobb oldali háromfejű karizom",
+        "origin": "A scapula tuberculum infraglenoidaléja (caput longum); a humerus hátsó felszíne a sulcus nervi radialis felett (caput laterale) és alatt (caput mediale).",
+        "insertion": "Az ulna olecranonja.",
+        "innervation": "N. radialis (C6–C8).",
+        "action": "Feszíti a könyököt; a caput longum a vállízületben a kar feszítésében és közelítésében is részt vesz."
+      }
+    },
+    "left_triceps_brachii": {
+      "latinName": "Musculus triceps brachii",
+      "en": {
+        "origin": "Infraglenoid tubercle of the scapula (long head); back of the humerus above the radial groove (lateral head) and below it (medial head).",
+        "insertion": "Olecranon of the ulna.",
+        "innervation": "Radial nerve (C6–C8).",
+        "action": "Extends the elbow; the long head also helps extend and adduct the arm at the shoulder."
+      },
+      "hu": {
+        "name": "bal oldali háromfejű karizom",
+        "origin": "A scapula tuberculum infraglenoidaléja (caput longum); a humerus hátsó felszíne a sulcus nervi radialis felett (caput laterale) és alatt (caput mediale).",
+        "insertion": "Az ulna olecranonja.",
+        "innervation": "N. radialis (C6–C8).",
+        "action": "Feszíti a könyököt; a caput longum a vállízületben a kar feszítésében és közelítésében is részt vesz."
+      }
+    },
+    "flexor_carpi_ulnaris": {
+      "latinName": "Musculus flexor carpi ulnaris",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); medial margin of the olecranon and the upper two-thirds of the posterior border of the ulna (ulnar head).",
+        "insertion": "Pisiform, and through the pisohamate and pisometacarpal ligaments the hook of the hamate and the base of the fifth metacarpal.",
+        "innervation": "Ulnar nerve (C7–T1).",
+        "action": "Flexes the hand at the wrist and bends it toward the ulnar side (adduction)."
+      },
+      "hu": {
+        "name": "singcsonti csuklóhajlító izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az olecranon medialis széle és az ulna margo posteriorának felső kétharmada (caput ulnare).",
+        "insertion": "Az os pisiforme, majd a lig. pisohamatumon és a lig. pisometacarpalén keresztül a hamulus ossis hamati és az V. metacarpus basisa.",
+        "innervation": "N. ulnaris (C7–Th1).",
+        "action": "Hajlítja a csuklót, és a kisujj oldala felé közelíti a kezet."
+      }
+    },
+    "right_flexor_carpi_ulnaris": {
+      "latinName": "Musculus flexor carpi ulnaris",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); medial margin of the olecranon and the upper two-thirds of the posterior border of the ulna (ulnar head).",
+        "insertion": "Pisiform, and through the pisohamate and pisometacarpal ligaments the hook of the hamate and the base of the fifth metacarpal.",
+        "innervation": "Ulnar nerve (C7–T1).",
+        "action": "Flexes the hand at the wrist and bends it toward the ulnar side (adduction)."
+      },
+      "hu": {
+        "name": "jobb oldali singcsonti csuklóhajlító izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az olecranon medialis széle és az ulna margo posteriorának felső kétharmada (caput ulnare).",
+        "insertion": "Az os pisiforme, majd a lig. pisohamatumon és a lig. pisometacarpalén keresztül a hamulus ossis hamati és az V. metacarpus basisa.",
+        "innervation": "N. ulnaris (C7–Th1).",
+        "action": "Hajlítja a csuklót, és a kisujj oldala felé közelíti a kezet."
+      }
+    },
+    "left_flexor_carpi_ulnaris": {
+      "latinName": "Musculus flexor carpi ulnaris",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); medial margin of the olecranon and the upper two-thirds of the posterior border of the ulna (ulnar head).",
+        "insertion": "Pisiform, and through the pisohamate and pisometacarpal ligaments the hook of the hamate and the base of the fifth metacarpal.",
+        "innervation": "Ulnar nerve (C7–T1).",
+        "action": "Flexes the hand at the wrist and bends it toward the ulnar side (adduction)."
+      },
+      "hu": {
+        "name": "bal oldali singcsonti csuklóhajlító izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az olecranon medialis széle és az ulna margo posteriorának felső kétharmada (caput ulnare).",
+        "insertion": "Az os pisiforme, majd a lig. pisohamatumon és a lig. pisometacarpalén keresztül a hamulus ossis hamati és az V. metacarpus basisa.",
+        "innervation": "N. ulnaris (C7–Th1).",
+        "action": "Hajlítja a csuklót, és a kisujj oldala felé közelíti a kezet."
+      }
+    },
+    "pronator_teres": {
+      "latinName": "Musculus pronator teres",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); coronoid process of the ulna (ulnar head).",
+        "insertion": "Middle of the lateral surface of the radius (pronator tuberosity).",
+        "innervation": "Median nerve (C6–C7).",
+        "action": "Pronates the forearm; helps flex the elbow."
+      },
+      "hu": {
+        "name": "kerek borintó izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az ulna processus coronoideusa (caput ulnare).",
+        "insertion": "A radius lateralis felszínének közepe (tuberositas pronatoria).",
+        "innervation": "N. medianus (C6–C7).",
+        "action": "Befelé forgatja (pronálja) az alkart; segíti a könyök hajlítását."
+      }
+    },
+    "right_pronator_teres": {
+      "latinName": "Musculus pronator teres",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); coronoid process of the ulna (ulnar head).",
+        "insertion": "Middle of the lateral surface of the radius (pronator tuberosity).",
+        "innervation": "Median nerve (C6–C7).",
+        "action": "Pronates the forearm; helps flex the elbow."
+      },
+      "hu": {
+        "name": "jobb oldali kerek borintó izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az ulna processus coronoideusa (caput ulnare).",
+        "insertion": "A radius lateralis felszínének közepe (tuberositas pronatoria).",
+        "innervation": "N. medianus (C6–C7).",
+        "action": "Befelé forgatja (pronálja) az alkart; segíti a könyök hajlítását."
+      }
+    },
+    "left_pronator_teres": {
+      "latinName": "Musculus pronator teres",
+      "en": {
+        "origin": "Medial epicondyle of the humerus (humeral head); coronoid process of the ulna (ulnar head).",
+        "insertion": "Middle of the lateral surface of the radius (pronator tuberosity).",
+        "innervation": "Median nerve (C6–C7).",
+        "action": "Pronates the forearm; helps flex the elbow."
+      },
+      "hu": {
+        "name": "bal oldali kerek borintó izom",
+        "origin": "A humerus epicondylus medialisa (caput humerale); az ulna processus coronoideusa (caput ulnare).",
+        "insertion": "A radius lateralis felszínének közepe (tuberositas pronatoria).",
+        "innervation": "N. medianus (C6–C7).",
+        "action": "Befelé forgatja (pronálja) az alkart; segíti a könyök hajlítását."
+      }
+    },
+    "adductor_pollicis": {
+      "latinName": "Musculus adductor pollicis",
+      "en": {
+        "origin": "Capitate and the bases of the second and third metacarpals (oblique head); front of the shaft of the third metacarpal (transverse head).",
+        "insertion": "Medial (ulnar) side of the base of the proximal phalanx of the thumb, through the ulnar sesamoid bone.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adducts the thumb, drawing it against the palm and the index finger, as in a firm grip."
+      },
+      "hu": {
+        "name": "hüvelykujj-közelítő izom",
+        "origin": "Az os capitatum és a II–III. metacarpus basisa (caput obliquum); a III. metacarpus corpusának tenyéri felszíne (caput transversum).",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának medialis (ulnaris) oldala, az ulnaris oldali os sesamoideumon keresztül.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "Közelíti a hüvelykujjat: a tenyérhez és a mutatóujjhoz szorítja, mint erős fogáskor."
+      }
+    },
+    "right_adductor_pollicis": {
+      "latinName": "Musculus adductor pollicis",
+      "en": {
+        "origin": "Capitate and the bases of the second and third metacarpals (oblique head); front of the shaft of the third metacarpal (transverse head).",
+        "insertion": "Medial (ulnar) side of the base of the proximal phalanx of the thumb, through the ulnar sesamoid bone.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adducts the thumb, drawing it against the palm and the index finger, as in a firm grip."
+      },
+      "hu": {
+        "name": "jobb oldali hüvelykujj-közelítő izom",
+        "origin": "Az os capitatum és a II–III. metacarpus basisa (caput obliquum); a III. metacarpus corpusának tenyéri felszíne (caput transversum).",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának medialis (ulnaris) oldala, az ulnaris oldali os sesamoideumon keresztül.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "Közelíti a hüvelykujjat: a tenyérhez és a mutatóujjhoz szorítja, mint erős fogáskor."
+      }
+    },
+    "left_adductor_pollicis": {
+      "latinName": "Musculus adductor pollicis",
+      "en": {
+        "origin": "Capitate and the bases of the second and third metacarpals (oblique head); front of the shaft of the third metacarpal (transverse head).",
+        "insertion": "Medial (ulnar) side of the base of the proximal phalanx of the thumb, through the ulnar sesamoid bone.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adducts the thumb, drawing it against the palm and the index finger, as in a firm grip."
+      },
+      "hu": {
+        "name": "bal oldali hüvelykujj-közelítő izom",
+        "origin": "Az os capitatum és a II–III. metacarpus basisa (caput obliquum); a III. metacarpus corpusának tenyéri felszíne (caput transversum).",
+        "insertion": "A hüvelykujj phalanx proximalisa basisának medialis (ulnaris) oldala, az ulnaris oldali os sesamoideumon keresztül.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "Közelíti a hüvelykujjat: a tenyérhez és a mutatóujjhoz szorítja, mint erős fogáskor."
+      }
+    },
+    "dorsal_interossei_of_hand": {
+      "latinName": "Musculi interossei dorsales manus",
+      "en": {
+        "origin": "Adjacent sides of the first to fifth metacarpals, each muscle by two heads.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index finger, both sides of the middle finger and the ring finger.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Abduct the index, middle and ring fingers away from the axis of the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a kéz háti csontközti izmai",
+        "origin": "Az I–V. metacarpus egymás felé néző oldalai, mindegyik izom két fejjel.",
+        "insertion": "A mutatóujj, a középső ujj két oldala és a gyűrűsujj phalanx proximalisainak basisa és dorsalis aponeurosisa.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, középső és gyűrűsujjat a középső ujj tengelyétől távolítják; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "dorsal_interossei_of_right_hand": {
+      "latinName": "Musculi interossei dorsales manus",
+      "en": {
+        "origin": "Adjacent sides of the first to fifth metacarpals, each muscle by two heads.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index finger, both sides of the middle finger and the ring finger.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Abduct the index, middle and ring fingers away from the axis of the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a jobb kéz háti csontközti izmai",
+        "origin": "Az I–V. metacarpus egymás felé néző oldalai, mindegyik izom két fejjel.",
+        "insertion": "A mutatóujj, a középső ujj két oldala és a gyűrűsujj phalanx proximalisainak basisa és dorsalis aponeurosisa.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, középső és gyűrűsujjat a középső ujj tengelyétől távolítják; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "dorsal_interossei_of_left_hand": {
+      "latinName": "Musculi interossei dorsales manus",
+      "en": {
+        "origin": "Adjacent sides of the first to fifth metacarpals, each muscle by two heads.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index finger, both sides of the middle finger and the ring finger.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Abduct the index, middle and ring fingers away from the axis of the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a bal kéz háti csontközti izmai",
+        "origin": "Az I–V. metacarpus egymás felé néző oldalai, mindegyik izom két fejjel.",
+        "insertion": "A mutatóujj, a középső ujj két oldala és a gyűrűsujj phalanx proximalisainak basisa és dorsalis aponeurosisa.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, középső és gyűrűsujjat a középső ujj tengelyétől távolítják; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "palmar_interossei_of_hand": {
+      "latinName": "Musculi interossei palmares",
+      "en": {
+        "origin": "Sides of the second, fourth and fifth metacarpals that face the middle finger.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index, ring and little fingers, on the same side.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adduct the index, ring and little fingers toward the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a kéz tenyéri csontközti izmai",
+        "origin": "A II., IV. és V. metacarpus középső ujj felé néző oldala.",
+        "insertion": "A mutató-, gyűrűs- és kisujj phalanx proximalisainak basisa és dorsalis aponeurosisa, ugyanazon az oldalon.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, gyűrűs- és kisujjat a középső ujjhoz közelítik; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "palmar_interossei_of_right_hand": {
+      "latinName": "Musculi interossei palmares",
+      "en": {
+        "origin": "Sides of the second, fourth and fifth metacarpals that face the middle finger.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index, ring and little fingers, on the same side.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adduct the index, ring and little fingers toward the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a jobb kéz tenyéri csontközti izmai",
+        "origin": "A II., IV. és V. metacarpus középső ujj felé néző oldala.",
+        "insertion": "A mutató-, gyűrűs- és kisujj phalanx proximalisainak basisa és dorsalis aponeurosisa, ugyanazon az oldalon.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, gyűrűs- és kisujjat a középső ujjhoz közelítik; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "palmar_interossei_of_left_hand": {
+      "latinName": "Musculi interossei palmares",
+      "en": {
+        "origin": "Sides of the second, fourth and fifth metacarpals that face the middle finger.",
+        "insertion": "Bases of the proximal phalanges and the extensor expansions of the index, ring and little fingers, on the same side.",
+        "innervation": "Deep branch of the ulnar nerve (C8–T1).",
+        "action": "Adduct the index, ring and little fingers toward the middle finger; help flex the metacarpophalangeal joints and extend the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a bal kéz tenyéri csontközti izmai",
+        "origin": "A II., IV. és V. metacarpus középső ujj felé néző oldala.",
+        "insertion": "A mutató-, gyűrűs- és kisujj phalanx proximalisainak basisa és dorsalis aponeurosisa, ugyanazon az oldalon.",
+        "innervation": "N. ulnaris ramus profundus (C8–Th1).",
+        "action": "A mutató-, gyűrűs- és kisujjat a középső ujjhoz közelítik; segítik az ujjak hajlítását a metacarpophalangealis ízületekben és feszítését az interphalangealis ízületekben."
+      }
+    },
+    "lumbricals_of_hand": {
+      "latinName": "Musculi lumbricales manus",
+      "en": {
+        "origin": "Tendons of flexor digitorum profundus in the palm.",
+        "insertion": "Radial sides of the extensor expansions of the index, middle, ring and little fingers.",
+        "innervation": "First and second by the median nerve, third and fourth by the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flex the fingers at the metacarpophalangeal joints and extend them at the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a kéz féregszerű izmai",
+        "origin": "A m. flexor digitorum profundus inai a tenyérben.",
+        "insertion": "A mutató-, középső, gyűrűs- és kisujj dorsalis aponeurosisának radialis oldala.",
+        "innervation": "Az első kettőt a n. medianus, a harmadikat és negyediket a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Az ujjakat a metacarpophalangealis ízületekben hajlítják, az interphalangealis ízületekben feszítik."
+      }
+    },
+    "lumbricals_of_right_hand": {
+      "latinName": "Musculi lumbricales manus",
+      "en": {
+        "origin": "Tendons of flexor digitorum profundus in the palm.",
+        "insertion": "Radial sides of the extensor expansions of the index, middle, ring and little fingers.",
+        "innervation": "First and second by the median nerve, third and fourth by the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flex the fingers at the metacarpophalangeal joints and extend them at the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a jobb kéz féregszerű izmai",
+        "origin": "A m. flexor digitorum profundus inai a tenyérben.",
+        "insertion": "A mutató-, középső, gyűrűs- és kisujj dorsalis aponeurosisának radialis oldala.",
+        "innervation": "Az első kettőt a n. medianus, a harmadikat és negyediket a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Az ujjakat a metacarpophalangealis ízületekben hajlítják, az interphalangealis ízületekben feszítik."
+      }
+    },
+    "lumbricals_of_left_hand": {
+      "latinName": "Musculi lumbricales manus",
+      "en": {
+        "origin": "Tendons of flexor digitorum profundus in the palm.",
+        "insertion": "Radial sides of the extensor expansions of the index, middle, ring and little fingers.",
+        "innervation": "First and second by the median nerve, third and fourth by the deep branch of the ulnar nerve (C8–T1).",
+        "action": "Flex the fingers at the metacarpophalangeal joints and extend them at the interphalangeal joints."
+      },
+      "hu": {
+        "name": "a bal kéz féregszerű izmai",
+        "origin": "A m. flexor digitorum profundus inai a tenyérben.",
+        "insertion": "A mutató-, középső, gyűrűs- és kisujj dorsalis aponeurosisának radialis oldala.",
+        "innervation": "Az első kettőt a n. medianus, a harmadikat és negyediket a n. ulnaris ramus profundusa (C8–Th1).",
+        "action": "Az ujjakat a metacarpophalangealis ízületekben hajlítják, az interphalangealis ízületekben feszítik."
+      }
+    },
+    "gastrocnemius": {
+      "latinName": "Musculus gastrocnemius",
+      "en": {
+        "origin": "Femur just above the medial condyle (medial head); lateral surface of the lateral condyle of the femur (lateral head).",
+        "insertion": "Back of the calcaneus, through the calcaneal (Achilles) tendon.",
+        "innervation": "Tibial nerve (S1–S2).",
+        "action": "Plantarflexes the foot at the ankle; flexes the knee."
+      },
+      "hu": {
+        "name": "kétfejű lábikraizom",
+        "origin": "A femur a condylus medialis felett (caput mediale); a femur condylus lateralisának lateralis felszíne (caput laterale).",
+        "insertion": "A calcaneus hátsó felszíne, a tendo calcaneuson (Achilles-ín) keresztül.",
+        "innervation": "N. tibialis (S1–S2).",
+        "action": "A boka talpi hajlítását végzi; hajlítja a térdet."
+      }
+    },
+    "right_gastrocnemius": {
+      "latinName": "Musculus gastrocnemius",
+      "en": {
+        "origin": "Femur just above the medial condyle (medial head); lateral surface of the lateral condyle of the femur (lateral head).",
+        "insertion": "Back of the calcaneus, through the calcaneal (Achilles) tendon.",
+        "innervation": "Tibial nerve (S1–S2).",
+        "action": "Plantarflexes the foot at the ankle; flexes the knee."
+      },
+      "hu": {
+        "name": "jobb oldali kétfejű lábikraizom",
+        "origin": "A femur a condylus medialis felett (caput mediale); a femur condylus lateralisának lateralis felszíne (caput laterale).",
+        "insertion": "A calcaneus hátsó felszíne, a tendo calcaneuson (Achilles-ín) keresztül.",
+        "innervation": "N. tibialis (S1–S2).",
+        "action": "A boka talpi hajlítását végzi; hajlítja a térdet."
+      }
+    },
+    "left_gastrocnemius": {
+      "latinName": "Musculus gastrocnemius",
+      "en": {
+        "origin": "Femur just above the medial condyle (medial head); lateral surface of the lateral condyle of the femur (lateral head).",
+        "insertion": "Back of the calcaneus, through the calcaneal (Achilles) tendon.",
+        "innervation": "Tibial nerve (S1–S2).",
+        "action": "Plantarflexes the foot at the ankle; flexes the knee."
+      },
+      "hu": {
+        "name": "bal oldali kétfejű lábikraizom",
+        "origin": "A femur a condylus medialis felett (caput mediale); a femur condylus lateralisának lateralis felszíne (caput laterale).",
+        "insertion": "A calcaneus hátsó felszíne, a tendo calcaneuson (Achilles-ín) keresztül.",
+        "innervation": "N. tibialis (S1–S2).",
+        "action": "A boka talpi hajlítását végzi; hajlítja a térdet."
+      }
+    },
+    "biceps_femoris": {
+      "latinName": "Musculus biceps femoris",
+      "en": {
+        "origin": "Ischial tuberosity (long head); lateral lip of the linea aspera and the lateral supracondylar line of the femur (short head).",
+        "insertion": "Head of the fibula.",
+        "innervation": "Long head: tibial part of the sciatic nerve; short head: common fibular part (L5–S2).",
+        "action": "Flexes the knee and rotates the bent leg laterally; the long head also extends the hip."
+      },
+      "hu": {
+        "name": "kétfejű combizom",
+        "origin": "A tuber ischiadicum (caput longum); a linea aspera labium lateraléja és a femur linea supracondylaris lateralisa (caput breve).",
+        "insertion": "A caput fibulae.",
+        "innervation": "Caput longum: a n. ischiadicus tibialis része; caput breve: a fibularis communis része (L5–S2).",
+        "action": "Hajlítja a térdet és kifelé forgatja a behajlított lábszárat; a caput longum a csípőt is feszíti."
+      }
+    },
+    "right_biceps_femoris": {
+      "latinName": "Musculus biceps femoris",
+      "en": {
+        "origin": "Ischial tuberosity (long head); lateral lip of the linea aspera and the lateral supracondylar line of the femur (short head).",
+        "insertion": "Head of the fibula.",
+        "innervation": "Long head: tibial part of the sciatic nerve; short head: common fibular part (L5–S2).",
+        "action": "Flexes the knee and rotates the bent leg laterally; the long head also extends the hip."
+      },
+      "hu": {
+        "name": "jobb oldali kétfejű combizom",
+        "origin": "A tuber ischiadicum (caput longum); a linea aspera labium lateraléja és a femur linea supracondylaris lateralisa (caput breve).",
+        "insertion": "A caput fibulae.",
+        "innervation": "Caput longum: a n. ischiadicus tibialis része; caput breve: a fibularis communis része (L5–S2).",
+        "action": "Hajlítja a térdet és kifelé forgatja a behajlított lábszárat; a caput longum a csípőt is feszíti."
+      }
+    },
+    "left_biceps_femoris": {
+      "latinName": "Musculus biceps femoris",
+      "en": {
+        "origin": "Ischial tuberosity (long head); lateral lip of the linea aspera and the lateral supracondylar line of the femur (short head).",
+        "insertion": "Head of the fibula.",
+        "innervation": "Long head: tibial part of the sciatic nerve; short head: common fibular part (L5–S2).",
+        "action": "Flexes the knee and rotates the bent leg laterally; the long head also extends the hip."
+      },
+      "hu": {
+        "name": "bal oldali kétfejű combizom",
+        "origin": "A tuber ischiadicum (caput longum); a linea aspera labium lateraléja és a femur linea supracondylaris lateralisa (caput breve).",
+        "insertion": "A caput fibulae.",
+        "innervation": "Caput longum: a n. ischiadicus tibialis része; caput breve: a fibularis communis része (L5–S2).",
+        "action": "Hajlítja a térdet és kifelé forgatja a behajlított lábszárat; a caput longum a csípőt is feszíti."
+      }
+    },
+    "rectus_femoris": {
+      "latinName": "Musculus rectus femoris",
+      "en": {
+        "origin": "Anterior inferior iliac spine (straight head) and the ilium just above the acetabulum (reflected head).",
+        "insertion": "Base of the patella, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; flexes the hip."
+      },
+      "hu": {
+        "name": "egyenes combizom",
+        "origin": "A spina iliaca anterior inferior (caput rectum) és az os ilium közvetlenül az acetabulum felett (caput reflexum).",
+        "insertion": "A patella basisa, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; hajlítja a csípőt."
+      }
+    },
+    "right_rectus_femoris": {
+      "latinName": "Musculus rectus femoris",
+      "en": {
+        "origin": "Anterior inferior iliac spine (straight head) and the ilium just above the acetabulum (reflected head).",
+        "insertion": "Base of the patella, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; flexes the hip."
+      },
+      "hu": {
+        "name": "jobb oldali egyenes combizom",
+        "origin": "A spina iliaca anterior inferior (caput rectum) és az os ilium közvetlenül az acetabulum felett (caput reflexum).",
+        "insertion": "A patella basisa, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; hajlítja a csípőt."
+      }
+    },
+    "left_rectus_femoris": {
+      "latinName": "Musculus rectus femoris",
+      "en": {
+        "origin": "Anterior inferior iliac spine (straight head) and the ilium just above the acetabulum (reflected head).",
+        "insertion": "Base of the patella, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; flexes the hip."
+      },
+      "hu": {
+        "name": "bal oldali egyenes combizom",
+        "origin": "A spina iliaca anterior inferior (caput rectum) és az os ilium közvetlenül az acetabulum felett (caput reflexum).",
+        "insertion": "A patella basisa, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; hajlítja a csípőt."
+      }
+    },
+    "vastus_lateralis": {
+      "latinName": "Musculus vastus lateralis",
+      "en": {
+        "origin": "Greater trochanter, upper part of the intertrochanteric line and the lateral lip of the linea aspera.",
+        "insertion": "Lateral side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "külső vaskos combizom",
+        "origin": "A trochanter major, a linea intertrochanterica felső része és a linea aspera labium lateraléja.",
+        "insertion": "A patella lateralis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "right_vastus_lateralis": {
+      "latinName": "Musculus vastus lateralis",
+      "en": {
+        "origin": "Greater trochanter, upper part of the intertrochanteric line and the lateral lip of the linea aspera.",
+        "insertion": "Lateral side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "jobb oldali külső vaskos combizom",
+        "origin": "A trochanter major, a linea intertrochanterica felső része és a linea aspera labium lateraléja.",
+        "insertion": "A patella lateralis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "left_vastus_lateralis": {
+      "latinName": "Musculus vastus lateralis",
+      "en": {
+        "origin": "Greater trochanter, upper part of the intertrochanteric line and the lateral lip of the linea aspera.",
+        "insertion": "Lateral side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "bal oldali külső vaskos combizom",
+        "origin": "A trochanter major, a linea intertrochanterica felső része és a linea aspera labium lateraléja.",
+        "insertion": "A patella lateralis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "vastus_medialis": {
+      "latinName": "Musculus vastus medialis",
+      "en": {
+        "origin": "Lower part of the intertrochanteric line, the spiral line and the medial lip of the linea aspera.",
+        "insertion": "Medial side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; its lowest fibres help keep the patella in its groove."
+      },
+      "hu": {
+        "name": "belső vaskos combizom",
+        "origin": "A linea intertrochanterica alsó része, a linea spiralis és a linea aspera labium medialéja.",
+        "insertion": "A patella medialis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; legalsó rostjai segítenek a patellát a vájatában tartani."
+      }
+    },
+    "right_vastus_medialis": {
+      "latinName": "Musculus vastus medialis",
+      "en": {
+        "origin": "Lower part of the intertrochanteric line, the spiral line and the medial lip of the linea aspera.",
+        "insertion": "Medial side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; its lowest fibres help keep the patella in its groove."
+      },
+      "hu": {
+        "name": "jobb oldali belső vaskos combizom",
+        "origin": "A linea intertrochanterica alsó része, a linea spiralis és a linea aspera labium medialéja.",
+        "insertion": "A patella medialis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; legalsó rostjai segítenek a patellát a vájatában tartani."
+      }
+    },
+    "left_vastus_medialis": {
+      "latinName": "Musculus vastus medialis",
+      "en": {
+        "origin": "Lower part of the intertrochanteric line, the spiral line and the medial lip of the linea aspera.",
+        "insertion": "Medial side of the patella and the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee; its lowest fibres help keep the patella in its groove."
+      },
+      "hu": {
+        "name": "bal oldali belső vaskos combizom",
+        "origin": "A linea intertrochanterica alsó része, a linea spiralis és a linea aspera labium medialéja.",
+        "insertion": "A patella medialis oldala és a quadriceps-ín, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet; legalsó rostjai segítenek a patellát a vájatában tartani."
+      }
+    },
+    "vastus_intermedius": {
+      "latinName": "Musculus vastus intermedius",
+      "en": {
+        "origin": "Front and lateral surfaces of the upper two-thirds of the femoral shaft.",
+        "insertion": "Deep surface of the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "középső vaskos combizom",
+        "origin": "A femur corpusának felső kétharmada, elülső és lateralis felszíne.",
+        "insertion": "A quadriceps-ín mély felszíne, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "right_vastus_intermedius": {
+      "latinName": "Musculus vastus intermedius",
+      "en": {
+        "origin": "Front and lateral surfaces of the upper two-thirds of the femoral shaft.",
+        "insertion": "Deep surface of the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "jobb oldali középső vaskos combizom",
+        "origin": "A femur corpusának felső kétharmada, elülső és lateralis felszíne.",
+        "insertion": "A quadriceps-ín mély felszíne, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "left_vastus_intermedius": {
+      "latinName": "Musculus vastus intermedius",
+      "en": {
+        "origin": "Front and lateral surfaces of the upper two-thirds of the femoral shaft.",
+        "insertion": "Deep surface of the quadriceps tendon, and through the patellar ligament the tibial tuberosity.",
+        "innervation": "Femoral nerve (L2–L4).",
+        "action": "Extends the knee."
+      },
+      "hu": {
+        "name": "bal oldali középső vaskos combizom",
+        "origin": "A femur corpusának felső kétharmada, elülső és lateralis felszíne.",
+        "insertion": "A quadriceps-ín mély felszíne, majd a lig. patellaen keresztül a tuberositas tibiae.",
+        "innervation": "N. femoralis (L2–L4).",
+        "action": "Feszíti a térdet."
+      }
+    },
+    "adductor_hallucis": {
+      "latinName": "Musculus adductor hallucis",
+      "en": {
+        "origin": "Bases of the second to fourth metatarsals (oblique head); plantar ligaments of the third to fifth metatarsophalangeal joints (transverse head).",
+        "insertion": "Lateral side of the base of the proximal phalanx of the big toe, through the lateral sesamoid bone.",
+        "innervation": "Deep branch of the lateral plantar nerve (S2–S3).",
+        "action": "Adducts the big toe; helps support the transverse arch of the foot."
+      },
+      "hu": {
+        "name": "nagylábujj-közelítő izom",
+        "origin": "A II–IV. metatarsus basisa (caput obliquum); a III–V. metatarsophalangealis ízületek talpi szalagjai (caput transversum).",
+        "insertion": "A nagylábujj phalanx proximalisa basisának lateralis oldala, a lateralis os sesamoideumon keresztül.",
+        "innervation": "N. plantaris lateralis ramus profundus (S2–S3).",
+        "action": "Közelíti a nagylábujjat; segít megtartani a láb haránt boltozatát."
+      }
+    },
+    "right_adductor_hallucis": {
+      "latinName": "Musculus adductor hallucis",
+      "en": {
+        "origin": "Bases of the second to fourth metatarsals (oblique head); plantar ligaments of the third to fifth metatarsophalangeal joints (transverse head).",
+        "insertion": "Lateral side of the base of the proximal phalanx of the big toe, through the lateral sesamoid bone.",
+        "innervation": "Deep branch of the lateral plantar nerve (S2–S3).",
+        "action": "Adducts the big toe; helps support the transverse arch of the foot."
+      },
+      "hu": {
+        "name": "jobb oldali nagylábujj-közelítő izom",
+        "origin": "A II–IV. metatarsus basisa (caput obliquum); a III–V. metatarsophalangealis ízületek talpi szalagjai (caput transversum).",
+        "insertion": "A nagylábujj phalanx proximalisa basisának lateralis oldala, a lateralis os sesamoideumon keresztül.",
+        "innervation": "N. plantaris lateralis ramus profundus (S2–S3).",
+        "action": "Közelíti a nagylábujjat; segít megtartani a láb haránt boltozatát."
+      }
+    },
+    "left_adductor_hallucis": {
+      "latinName": "Musculus adductor hallucis",
+      "en": {
+        "origin": "Bases of the second to fourth metatarsals (oblique head); plantar ligaments of the third to fifth metatarsophalangeal joints (transverse head).",
+        "insertion": "Lateral side of the base of the proximal phalanx of the big toe, through the lateral sesamoid bone.",
+        "innervation": "Deep branch of the lateral plantar nerve (S2–S3).",
+        "action": "Adducts the big toe; helps support the transverse arch of the foot."
+      },
+      "hu": {
+        "name": "bal oldali nagylábujj-közelítő izom",
+        "origin": "A II–IV. metatarsus basisa (caput obliquum); a III–V. metatarsophalangealis ízületek talpi szalagjai (caput transversum).",
+        "insertion": "A nagylábujj phalanx proximalisa basisának lateralis oldala, a lateralis os sesamoideumon keresztül.",
+        "innervation": "N. plantaris lateralis ramus profundus (S2–S3).",
+        "action": "Közelíti a nagylábujjat; segít megtartani a láb haránt boltozatát."
+      }
+    },
+    "flexor_hallucis_brevis": {
+      "latinName": "Musculus flexor hallucis brevis",
+      "en": {
+        "origin": "Plantar surfaces of the cuboid and the lateral cuneiform.",
+        "insertion": "Both sides of the base of the proximal phalanx of the big toe, through the two sesamoid bones.",
+        "innervation": "Medial plantar nerve (S1–S2).",
+        "action": "Flexes the big toe at the metatarsophalangeal joint."
+      },
+      "hu": {
+        "name": "rövid nagylábujj-hajlító izom",
+        "origin": "Az os cuboideum és az os cuneiforme laterale talpi felszíne.",
+        "insertion": "A nagylábujj phalanx proximalisa basisának két oldala, a két os sesamoideumon keresztül.",
+        "innervation": "N. plantaris medialis (S1–S2).",
+        "action": "Hajlítja a nagylábujjat az articulatio metatarsophalangeában."
+      }
+    },
+    "right_flexor_hallucis_brevis": {
+      "latinName": "Musculus flexor hallucis brevis",
+      "en": {
+        "origin": "Plantar surfaces of the cuboid and the lateral cuneiform.",
+        "insertion": "Both sides of the base of the proximal phalanx of the big toe, through the two sesamoid bones.",
+        "innervation": "Medial plantar nerve (S1–S2).",
+        "action": "Flexes the big toe at the metatarsophalangeal joint."
+      },
+      "hu": {
+        "name": "jobb oldali rövid nagylábujj-hajlító izom",
+        "origin": "Az os cuboideum és az os cuneiforme laterale talpi felszíne.",
+        "insertion": "A nagylábujj phalanx proximalisa basisának két oldala, a két os sesamoideumon keresztül.",
+        "innervation": "N. plantaris medialis (S1–S2).",
+        "action": "Hajlítja a nagylábujjat az articulatio metatarsophalangeában."
+      }
+    },
+    "left_flexor_hallucis_brevis": {
+      "latinName": "Musculus flexor hallucis brevis",
+      "en": {
+        "origin": "Plantar surfaces of the cuboid and the lateral cuneiform.",
+        "insertion": "Both sides of the base of the proximal phalanx of the big toe, through the two sesamoid bones.",
+        "innervation": "Medial plantar nerve (S1–S2).",
+        "action": "Flexes the big toe at the metatarsophalangeal joint."
+      },
+      "hu": {
+        "name": "bal oldali rövid nagylábujj-hajlító izom",
+        "origin": "Az os cuboideum és az os cuneiforme laterale talpi felszíne.",
+        "insertion": "A nagylábujj phalanx proximalisa basisának két oldala, a két os sesamoideumon keresztül.",
+        "innervation": "N. plantaris medialis (S1–S2).",
+        "action": "Hajlítja a nagylábujjat az articulatio metatarsophalangeában."
+      }
+    },
+    "transverse_part_of_trapezius": {
+      "latinName": "Pars transversa musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the seventh cervical to third thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Medial margin of the acromion and the upper lip of the spine of the scapula.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Draws the scapula toward the spine (retraction)."
+      },
+      "hu": {
+        "name": "a csuklyásizom harántrésze",
+        "origin": "A C7–Th3 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "Az acromion medialis széle és a spina scapulae felső ajka.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "A lapockát a gerinc felé húzza."
+      }
+    },
+    "transverse_part_of_right_trapezius": {
+      "latinName": "Pars transversa musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the seventh cervical to third thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Medial margin of the acromion and the upper lip of the spine of the scapula.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Draws the scapula toward the spine (retraction)."
+      },
+      "hu": {
+        "name": "a csuklyásizom jobb oldali harántrésze",
+        "origin": "A C7–Th3 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "Az acromion medialis széle és a spina scapulae felső ajka.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "A lapockát a gerinc felé húzza."
+      }
+    },
+    "transverse_part_of_left_trapezius": {
+      "latinName": "Pars transversa musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the seventh cervical to third thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Medial margin of the acromion and the upper lip of the spine of the scapula.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Draws the scapula toward the spine (retraction)."
+      },
+      "hu": {
+        "name": "a csuklyásizom bal oldali harántrésze",
+        "origin": "A C7–Th3 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "Az acromion medialis széle és a spina scapulae felső ajka.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "A lapockát a gerinc felé húzza."
+      }
+    },
+    "pubococcygeus": {
+      "latinName": "Musculus pubococcygeus",
+      "en": {
+        "origin": "Back of the body of the pubis and the front part of the tendinous arch of levator ani.",
+        "insertion": "Anococcygeal body and the coccyx; some fibres end in the perineal body and around the prostate or vagina.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and helps keep continence."
+      },
+      "hu": {
+        "name": "szeméremcsont–farokcsonti izom",
+        "origin": "A corpus ossis pubis hátsó felszíne és az arcus tendineus musculi levatoris ani elülső része.",
+        "insertion": "A corpus anococcygeum és az os coccygis; egyes rostjai a centrum perineiben, illetve a prostata vagy a vagina körül végződnek.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és segíti a kontinenciát."
+      }
+    },
+    "right_pubococcygeus": {
+      "latinName": "Musculus pubococcygeus",
+      "en": {
+        "origin": "Back of the body of the pubis and the front part of the tendinous arch of levator ani.",
+        "insertion": "Anococcygeal body and the coccyx; some fibres end in the perineal body and around the prostate or vagina.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and helps keep continence."
+      },
+      "hu": {
+        "name": "jobb oldali szeméremcsont–farokcsonti izom",
+        "origin": "A corpus ossis pubis hátsó felszíne és az arcus tendineus musculi levatoris ani elülső része.",
+        "insertion": "A corpus anococcygeum és az os coccygis; egyes rostjai a centrum perineiben, illetve a prostata vagy a vagina körül végződnek.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és segíti a kontinenciát."
+      }
+    },
+    "left_pubococcygeus": {
+      "latinName": "Musculus pubococcygeus",
+      "en": {
+        "origin": "Back of the body of the pubis and the front part of the tendinous arch of levator ani.",
+        "insertion": "Anococcygeal body and the coccyx; some fibres end in the perineal body and around the prostate or vagina.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and helps keep continence."
+      },
+      "hu": {
+        "name": "bal oldali szeméremcsont–farokcsonti izom",
+        "origin": "A corpus ossis pubis hátsó felszíne és az arcus tendineus musculi levatoris ani elülső része.",
+        "insertion": "A corpus anococcygeum és az os coccygis; egyes rostjai a centrum perineiben, illetve a prostata vagy a vagina körül végződnek.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és segíti a kontinenciát."
+      }
+    },
+    "iliococcygeus": {
+      "latinName": "Musculus iliococcygeus",
+      "en": {
+        "origin": "Back part of the tendinous arch of levator ani and the ischial spine.",
+        "insertion": "Anococcygeal body and the last two segments of the coccyx.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and raises the pelvic floor."
+      },
+      "hu": {
+        "name": "csípőcsont–farokcsonti izom",
+        "origin": "Az arcus tendineus musculi levatoris ani hátsó része és a spina ischiadica.",
+        "insertion": "A corpus anococcygeum és az os coccygis utolsó két szelvénye.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és emeli a medencefeneket."
+      }
+    },
+    "right_iliococcygeus": {
+      "latinName": "Musculus iliococcygeus",
+      "en": {
+        "origin": "Back part of the tendinous arch of levator ani and the ischial spine.",
+        "insertion": "Anococcygeal body and the last two segments of the coccyx.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and raises the pelvic floor."
+      },
+      "hu": {
+        "name": "jobb oldali csípőcsont–farokcsonti izom",
+        "origin": "Az arcus tendineus musculi levatoris ani hátsó része és a spina ischiadica.",
+        "insertion": "A corpus anococcygeum és az os coccygis utolsó két szelvénye.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és emeli a medencefeneket."
+      }
+    },
+    "left_iliococcygeus": {
+      "latinName": "Musculus iliococcygeus",
+      "en": {
+        "origin": "Back part of the tendinous arch of levator ani and the ischial spine.",
+        "insertion": "Anococcygeal body and the last two segments of the coccyx.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Part of levator ani: supports the pelvic organs and raises the pelvic floor."
+      },
+      "hu": {
+        "name": "bal oldali csípőcsont–farokcsonti izom",
+        "origin": "Az arcus tendineus musculi levatoris ani hátsó része és a spina ischiadica.",
+        "insertion": "A corpus anococcygeum és az os coccygis utolsó két szelvénye.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "A m. levator ani része: alátámasztja a medencei szerveket és emeli a medencefeneket."
+      }
+    },
+    "puborectalis": {
+      "latinName": "Musculus puborectalis",
+      "en": {
+        "origin": "Back of the body of the pubis.",
+        "insertion": "Loops behind the anorectal junction and joins the muscle of the other side in a U-shaped sling.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Pulls the anorectal junction forward, keeping the anorectal angle that helps hold faeces; relaxes during defecation."
+      },
+      "hu": {
+        "name": "szeméremcsont–végbél izom",
+        "origin": "A corpus ossis pubis hátsó felszíne.",
+        "insertion": "Az anorectalis átmenet mögött hurkot képez, és a másik oldali izommal U alakú hevederré egyesül.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "Előre húzza az anorectalis átmenetet, fenntartva a széklet visszatartását segítő anorectalis szöget; székeléskor elernyed."
+      }
+    },
+    "right_puborectalis": {
+      "latinName": "Musculus puborectalis",
+      "en": {
+        "origin": "Back of the body of the pubis.",
+        "insertion": "Loops behind the anorectal junction and joins the muscle of the other side in a U-shaped sling.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Pulls the anorectal junction forward, keeping the anorectal angle that helps hold faeces; relaxes during defecation."
+      },
+      "hu": {
+        "name": "jobb oldali szeméremcsont–végbél izom",
+        "origin": "A corpus ossis pubis hátsó felszíne.",
+        "insertion": "Az anorectalis átmenet mögött hurkot képez, és a másik oldali izommal U alakú hevederré egyesül.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "Előre húzza az anorectalis átmenetet, fenntartva a széklet visszatartását segítő anorectalis szöget; székeléskor elernyed."
+      }
+    },
+    "left_puborectalis": {
+      "latinName": "Musculus puborectalis",
+      "en": {
+        "origin": "Back of the body of the pubis.",
+        "insertion": "Loops behind the anorectal junction and joins the muscle of the other side in a U-shaped sling.",
+        "innervation": "Nerve to levator ani (S3–S4) and the inferior rectal branch of the pudendal nerve.",
+        "action": "Pulls the anorectal junction forward, keeping the anorectal angle that helps hold faeces; relaxes during defecation."
+      },
+      "hu": {
+        "name": "bal oldali szeméremcsont–végbél izom",
+        "origin": "A corpus ossis pubis hátsó felszíne.",
+        "insertion": "Az anorectalis átmenet mögött hurkot képez, és a másik oldali izommal U alakú hevederré egyesül.",
+        "innervation": "A m. levator anihoz menő ideg (S3–S4) és a n. pudendus n. rectalis inferior ága.",
+        "action": "Előre húzza az anorectalis átmenetet, fenntartva a széklet visszatartását segítő anorectalis szöget; székeléskor elernyed."
+      }
+    },
+    "levatores_costarum_breves": {
+      "latinName": "Musculi levatores costarum breves",
+      "en": {
+        "origin": "Tips of the transverse processes of C7 and T1–T11.",
+        "insertion": "Outer surface of the rib just below, between its tubercle and angle.",
+        "innervation": "Posterior rami of the spinal nerves C8–T11.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "rövid bordaemelő izmok",
+        "origin": "A C7 és a Th1–Th11 csigolyák processus transversusainak csúcsa.",
+        "insertion": "A közvetlenül alattuk lévő borda külső felszíne, a tuberculum és az angulus costae között.",
+        "innervation": "A C8–Th11 gerincvelői idegek ramus posteriorai.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "right_levatores_costarum_breves": {
+      "latinName": "Musculi levatores costarum breves",
+      "en": {
+        "origin": "Tips of the transverse processes of C7 and T1–T11.",
+        "insertion": "Outer surface of the rib just below, between its tubercle and angle.",
+        "innervation": "Posterior rami of the spinal nerves C8–T11.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "jobb oldali rövid bordaemelő izmok",
+        "origin": "A C7 és a Th1–Th11 csigolyák processus transversusainak csúcsa.",
+        "insertion": "A közvetlenül alattuk lévő borda külső felszíne, a tuberculum és az angulus costae között.",
+        "innervation": "A C8–Th11 gerincvelői idegek ramus posteriorai.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "left_levatores_costarum_breves": {
+      "latinName": "Musculi levatores costarum breves",
+      "en": {
+        "origin": "Tips of the transverse processes of C7 and T1–T11.",
+        "insertion": "Outer surface of the rib just below, between its tubercle and angle.",
+        "innervation": "Posterior rami of the spinal nerves C8–T11.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "bal oldali rövid bordaemelő izmok",
+        "origin": "A C7 és a Th1–Th11 csigolyák processus transversusainak csúcsa.",
+        "insertion": "A közvetlenül alattuk lévő borda külső felszíne, a tuberculum és az angulus costae között.",
+        "innervation": "A C8–Th11 gerincvelői idegek ramus posteriorai.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "levatores_costarum_longi": {
+      "latinName": "Musculi levatores costarum longi",
+      "en": {
+        "origin": "Transverse processes of the lower thoracic vertebrae.",
+        "insertion": "Outer surface of the second rib below, skipping one rib.",
+        "innervation": "Posterior rami of the thoracic spinal nerves.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "hosszú bordaemelő izmok",
+        "origin": "Az alsó háti csigolyák processus transversusai.",
+        "insertion": "Egy bordát átugorva, a második alattuk lévő borda külső felszíne.",
+        "innervation": "A háti nn. spinales rami posteriores.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "right_levatores_costarum_longi": {
+      "latinName": "Musculi levatores costarum longi",
+      "en": {
+        "origin": "Transverse processes of the lower thoracic vertebrae.",
+        "insertion": "Outer surface of the second rib below, skipping one rib.",
+        "innervation": "Posterior rami of the thoracic spinal nerves.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "jobb oldali hosszú bordaemelő izmok",
+        "origin": "Az alsó háti csigolyák processus transversusai.",
+        "insertion": "Egy bordát átugorva, a második alattuk lévő borda külső felszíne.",
+        "innervation": "A háti nn. spinales rami posteriores.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "left_levatores_costarum_longi": {
+      "latinName": "Musculi levatores costarum longi",
+      "en": {
+        "origin": "Transverse processes of the lower thoracic vertebrae.",
+        "insertion": "Outer surface of the second rib below, skipping one rib.",
+        "innervation": "Posterior rami of the thoracic spinal nerves.",
+        "action": "Raise the ribs; help extend, bend and rotate the vertebral column."
+      },
+      "hu": {
+        "name": "bal oldali hosszú bordaemelő izmok",
+        "origin": "Az alsó háti csigolyák processus transversusai.",
+        "insertion": "Egy bordát átugorva, a második alattuk lévő borda külső felszíne.",
+        "innervation": "A háti nn. spinales rami posteriores.",
+        "action": "Emelik a bordákat; segítik a gerinc feszítését, oldalra hajlítását és forgatását."
+      }
+    },
+    "interspinales_cervicis": {
+      "latinName": "Musculi interspinales cervicis",
+      "en": {
+        "origin": "Spinous process of each cervical vertebra from C3 down to T1.",
+        "insertion": "Spinous process of the vertebra above, from C2.",
+        "innervation": "Posterior rami of the cervical spinal nerves.",
+        "action": "Extend the neck."
+      },
+      "hu": {
+        "name": "nyaki tövisnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus spinosusai C3-tól Th1-ig.",
+        "insertion": "A felettük lévő csigolya processus spinosusa, C2-től.",
+        "innervation": "A nyaki nn. spinales rami posteriores.",
+        "action": "Feszítik a nyakat."
+      }
+    },
+    "right_interspinales_cervicis": {
+      "latinName": "Musculi interspinales cervicis",
+      "en": {
+        "origin": "Spinous process of each cervical vertebra from C3 down to T1.",
+        "insertion": "Spinous process of the vertebra above, from C2.",
+        "innervation": "Posterior rami of the cervical spinal nerves.",
+        "action": "Extend the neck."
+      },
+      "hu": {
+        "name": "jobb oldali nyaki tövisnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus spinosusai C3-tól Th1-ig.",
+        "insertion": "A felettük lévő csigolya processus spinosusa, C2-től.",
+        "innervation": "A nyaki nn. spinales rami posteriores.",
+        "action": "Feszítik a nyakat."
+      }
+    },
+    "left_interspinales_cervicis": {
+      "latinName": "Musculi interspinales cervicis",
+      "en": {
+        "origin": "Spinous process of each cervical vertebra from C3 down to T1.",
+        "insertion": "Spinous process of the vertebra above, from C2.",
+        "innervation": "Posterior rami of the cervical spinal nerves.",
+        "action": "Extend the neck."
+      },
+      "hu": {
+        "name": "bal oldali nyaki tövisnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus spinosusai C3-tól Th1-ig.",
+        "insertion": "A felettük lévő csigolya processus spinosusa, C2-től.",
+        "innervation": "A nyaki nn. spinales rami posteriores.",
+        "action": "Feszítik a nyakat."
+      }
+    },
+    "interspinales_lumborum": {
+      "latinName": "Musculi interspinales lumborum",
+      "en": {
+        "origin": "Spinous process of each lumbar vertebra.",
+        "insertion": "Spinous process of the vertebra above.",
+        "innervation": "Posterior rami of the lumbar spinal nerves.",
+        "action": "Extend the lumbar spine."
+      },
+      "hu": {
+        "name": "ágyéki tövisnyúlványközti izmok",
+        "origin": "Az ágyéki csigolyák processus spinosusai.",
+        "insertion": "A felette lévő csigolya processus spinosusa.",
+        "innervation": "Az ágyéki nn. spinales rami posteriores.",
+        "action": "Feszítik az ágyéki gerincet."
+      }
+    },
+    "right_interspinales_lumborum": {
+      "latinName": "Musculi interspinales lumborum",
+      "en": {
+        "origin": "Spinous process of each lumbar vertebra.",
+        "insertion": "Spinous process of the vertebra above.",
+        "innervation": "Posterior rami of the lumbar spinal nerves.",
+        "action": "Extend the lumbar spine."
+      },
+      "hu": {
+        "name": "jobb oldali ágyéki tövisnyúlványközti izmok",
+        "origin": "Az ágyéki csigolyák processus spinosusai.",
+        "insertion": "A felette lévő csigolya processus spinosusa.",
+        "innervation": "Az ágyéki nn. spinales rami posteriores.",
+        "action": "Feszítik az ágyéki gerincet."
+      }
+    },
+    "left_interspinales_lumborum": {
+      "latinName": "Musculi interspinales lumborum",
+      "en": {
+        "origin": "Spinous process of each lumbar vertebra.",
+        "insertion": "Spinous process of the vertebra above.",
+        "innervation": "Posterior rami of the lumbar spinal nerves.",
+        "action": "Extend the lumbar spine."
+      },
+      "hu": {
+        "name": "bal oldali ágyéki tövisnyúlványközti izmok",
+        "origin": "Az ágyéki csigolyák processus spinosusai.",
+        "insertion": "A felette lévő csigolya processus spinosusa.",
+        "innervation": "Az ágyéki nn. spinales rami posteriores.",
+        "action": "Feszítik az ágyéki gerincet."
+      }
+    },
+    "anterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii anteriores cervicis",
+      "en": {
+        "origin": "Anterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Anterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "elülső nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum anteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum anteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "right_anterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii anteriores cervicis",
+      "en": {
+        "origin": "Anterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Anterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "jobb oldali elülső nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum anteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum anteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "left_anterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii anteriores cervicis",
+      "en": {
+        "origin": "Anterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Anterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "bal oldali elülső nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum anteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum anteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "posterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii posteriores cervicis",
+      "en": {
+        "origin": "Posterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Posterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Posterior and anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "hátsó nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum posteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum posteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus posteriorai és anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "right_posterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii posteriores cervicis",
+      "en": {
+        "origin": "Posterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Posterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Posterior and anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "jobb oldali hátsó nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum posteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum posteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus posteriorai és anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "left_posterior_cervical_intertransversarii": {
+      "latinName": "Musculi intertransversarii posteriores cervicis",
+      "en": {
+        "origin": "Posterior tubercle of the transverse process of each cervical vertebra.",
+        "insertion": "Posterior tubercle of the transverse process of the vertebra above.",
+        "innervation": "Posterior and anterior rami of the cervical spinal nerves.",
+        "action": "Bend the neck to the same side."
+      },
+      "hu": {
+        "name": "bal oldali hátsó nyaki harántnyúlványközti izmok",
+        "origin": "A nyaki csigolyák processus transversusainak tuberculum posteriusa.",
+        "insertion": "A felettük lévő csigolya processus transversusának tuberculum posteriusa.",
+        "innervation": "A nyaki gerincvelői idegek ramus posteriorai és anteriorai.",
+        "action": "Ugyanarra az oldalra hajlítják a nyakat."
+      }
+    },
+    "left_longus_colli": {
+      "latinName": "Musculus longus colli",
+      "en": {
+        "origin": "Bodies of the upper thoracic and lower cervical vertebrae and the anterior tubercles of the transverse processes of C3–C5.",
+        "insertion": "Anterior tubercle of the atlas, the bodies of C2–C4 and the anterior tubercles of the transverse processes of C5–C6.",
+        "innervation": "Anterior rami of the spinal nerves C2–C6.",
+        "action": "Flexes the neck; its oblique parts help bend it to the side and turn it."
+      },
+      "hu": {
+        "name": "bal oldali hosszú nyakizom",
+        "origin": "A felső háti és alsó nyaki csigolyák teste és a C3–C5 processus transversusainak tuberculum anteriusa.",
+        "insertion": "Az atlas tuberculum anteriusa, a C2–C4 csigolyák teste és a C5–C6 processus transversusainak tuberculum anteriusa.",
+        "innervation": "A C2–C6 gerincvelői idegek ramus anteriorai.",
+        "action": "Hajlítja a nyakat; ferde részei segítenek oldalra hajlítani és forgatni."
+      }
+    },
+    "cricothyroid": {
+      "latinName": "Musculus cricothyroideus",
+      "en": {
+        "origin": "Front and side of the arch of the cricoid cartilage.",
+        "insertion": "Lower border of the thyroid lamina (straight part) and the inferior horn of the thyroid cartilage (oblique part).",
+        "innervation": "External branch of the superior laryngeal nerve (vagus nerve, CN X).",
+        "action": "Tilts the thyroid cartilage forward on the cricoid, lengthening and tensing the vocal folds to raise the pitch of the voice."
+      },
+      "hu": {
+        "name": "gyűrű-pajzsporc izom",
+        "origin": "A cartilago cricoidea ívének elülső és oldalsó felszíne.",
+        "insertion": "A lamina cartilaginis thyroideae alsó széle (pars recta) és a cartilago thyroidea cornu inferiusa (pars obliqua).",
+        "innervation": "A n. laryngeus superior ramus externusa (n. vagus, X. agyideg).",
+        "action": "A pajzsporcot előre billenti a gyűrűporcon, megnyújtja és megfeszíti a hangszalagokat, így emeli a hang magasságát."
+      }
+    },
+    "right_cricothyroid": {
+      "latinName": "Musculus cricothyroideus",
+      "en": {
+        "origin": "Front and side of the arch of the cricoid cartilage.",
+        "insertion": "Lower border of the thyroid lamina (straight part) and the inferior horn of the thyroid cartilage (oblique part).",
+        "innervation": "External branch of the superior laryngeal nerve (vagus nerve, CN X).",
+        "action": "Tilts the thyroid cartilage forward on the cricoid, lengthening and tensing the vocal folds to raise the pitch of the voice."
+      },
+      "hu": {
+        "name": "jobb oldali gyűrű-pajzsporc izom",
+        "origin": "A cartilago cricoidea ívének elülső és oldalsó felszíne.",
+        "insertion": "A lamina cartilaginis thyroideae alsó széle (pars recta) és a cartilago thyroidea cornu inferiusa (pars obliqua).",
+        "innervation": "A n. laryngeus superior ramus externusa (n. vagus, X. agyideg).",
+        "action": "A pajzsporcot előre billenti a gyűrűporcon, megnyújtja és megfeszíti a hangszalagokat, így emeli a hang magasságát."
+      }
+    },
+    "left_cricothyroid": {
+      "latinName": "Musculus cricothyroideus",
+      "en": {
+        "origin": "Front and side of the arch of the cricoid cartilage.",
+        "insertion": "Lower border of the thyroid lamina (straight part) and the inferior horn of the thyroid cartilage (oblique part).",
+        "innervation": "External branch of the superior laryngeal nerve (vagus nerve, CN X).",
+        "action": "Tilts the thyroid cartilage forward on the cricoid, lengthening and tensing the vocal folds to raise the pitch of the voice."
+      },
+      "hu": {
+        "name": "bal oldali gyűrű-pajzsporc izom",
+        "origin": "A cartilago cricoidea ívének elülső és oldalsó felszíne.",
+        "insertion": "A lamina cartilaginis thyroideae alsó széle (pars recta) és a cartilago thyroidea cornu inferiusa (pars obliqua).",
+        "innervation": "A n. laryngeus superior ramus externusa (n. vagus, X. agyideg).",
+        "action": "A pajzsporcot előre billenti a gyűrűporcon, megnyújtja és megfeszíti a hangszalagokat, így emeli a hang magasságát."
+      }
+    },
+    "aryepiglotticus": {
+      "latinName": "Musculus aryepiglotticus",
+      "en": {
+        "origin": "Apex of the arytenoid cartilage, continuing the oblique arytenoid muscle.",
+        "insertion": "Lateral margin of the epiglottis, running in the aryepiglottic fold.",
+        "innervation": "Recurrent laryngeal nerve (vagus nerve, CN X).",
+        "action": "Narrows the entrance of the larynx and helps tip the epiglottis back during swallowing."
+      },
+      "hu": {
+        "name": "kannaporc-gégefedő izom",
+        "origin": "A cartilago arytenoidea csúcsa, a m. arytenoideus obliquus folytatásaként.",
+        "insertion": "Az epiglottis lateralis széle, a plica aryepiglotticában haladva.",
+        "innervation": "N. laryngeus recurrens (n. vagus, X. agyideg).",
+        "action": "Szűkíti a gége bemenetét, és nyeléskor segít hátrabillenteni az epiglottist."
+      }
+    },
+    "right_aryepiglotticus": {
+      "latinName": "Musculus aryepiglotticus",
+      "en": {
+        "origin": "Apex of the arytenoid cartilage, continuing the oblique arytenoid muscle.",
+        "insertion": "Lateral margin of the epiglottis, running in the aryepiglottic fold.",
+        "innervation": "Recurrent laryngeal nerve (vagus nerve, CN X).",
+        "action": "Narrows the entrance of the larynx and helps tip the epiglottis back during swallowing."
+      },
+      "hu": {
+        "name": "jobb oldali kannaporc-gégefedő izom",
+        "origin": "A cartilago arytenoidea csúcsa, a m. arytenoideus obliquus folytatásaként.",
+        "insertion": "Az epiglottis lateralis széle, a plica aryepiglotticában haladva.",
+        "innervation": "N. laryngeus recurrens (n. vagus, X. agyideg).",
+        "action": "Szűkíti a gége bemenetét, és nyeléskor segít hátrabillenteni az epiglottist."
+      }
+    },
+    "left_aryepiglotticus": {
+      "latinName": "Musculus aryepiglotticus",
+      "en": {
+        "origin": "Apex of the arytenoid cartilage, continuing the oblique arytenoid muscle.",
+        "insertion": "Lateral margin of the epiglottis, running in the aryepiglottic fold.",
+        "innervation": "Recurrent laryngeal nerve (vagus nerve, CN X).",
+        "action": "Narrows the entrance of the larynx and helps tip the epiglottis back during swallowing."
+      },
+      "hu": {
+        "name": "bal oldali kannaporc-gégefedő izom",
+        "origin": "A cartilago arytenoidea csúcsa, a m. arytenoideus obliquus folytatásaként.",
+        "insertion": "Az epiglottis lateralis széle, a plica aryepiglotticában haladva.",
+        "innervation": "N. laryngeus recurrens (n. vagus, X. agyideg).",
+        "action": "Szűkíti a gége bemenetét, és nyeléskor segít hátrabillenteni az epiglottist."
       }
     }
   }

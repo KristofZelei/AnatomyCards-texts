@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -2068,17 +2068,17 @@
     "prevertebral_muscle": {
       "latinName": "Musculi prevertebrales",
       "en": {
-        "origin": "Atlas and the transverse processes of C3–C6 (rectus capitis anterior and lateralis, longus capitis); bodies of C5–T3 and transverse processes of C3–C5 (longus colli); bodies of T12–L5 and transverse processes of L1–L5 (psoas major).",
-        "insertion": "Basilar part of the occipital bone (rectus capitis anterior and longus capitis), jugular process of the occipital bone (rectus capitis lateralis), the anterior tubercle of the atlas, the bodies of C2–C4 and the transverse processes of C5–C6 (longus colli), and the lesser trochanter of the femur (psoas major).",
-        "innervation": "Anterior rami of C1–C6 (neck muscles) and L1–L3 (psoas major).",
-        "action": "Flex the head and neck and bend them to the side; psoas major flexes the thigh at the hip and the lumbar spine."
+        "origin": "Atlas and the transverse processes of C3–C6 (rectus capitis anterior and lateralis, longus capitis); bodies of C5–T3 and transverse processes of C3–C5 (longus colli).",
+        "insertion": "Basilar part of the occipital bone (rectus capitis anterior and longus capitis), jugular process of the occipital bone (rectus capitis lateralis); the anterior tubercle of the atlas, the bodies of C2–C4 and the transverse processes of C5–C6 (longus colli).",
+        "innervation": "Anterior rami of C1–C6.",
+        "action": "Flex the head and neck and bend them to the side."
       },
       "hu": {
         "name": "gerinc előtti izmok",
-        "origin": "Az atlas és C3–C6 processus transversusai (m. rectus capitis anterior és lateralis, m. longus capitis); C5–Th3 corpus vertebraei és C3–C5 processus transversusai (m. longus colli); Th12–L5 corpus vertebraei és L1–L5 processus transversusai (m. psoas major).",
-        "insertion": "Az os occipitale pars basilarisa (m. rectus capitis anterior, m. longus capitis), az os occipitale processus jugularisa (m. rectus capitis lateralis), az atlas tuberculum anteriusa, C2–C4 corpus vertebraei és C5–C6 processus transversusai (m. longus colli), valamint a femur trochanter minorja (m. psoas major).",
-        "innervation": "C1–C6 (nyakizmok) és L1–L3 (m. psoas major) rami anteriores.",
-        "action": "Előrehajlítják a fejet és a nyakat, és oldalra hajlítják őket; a m. psoas major hajlítja a combot az articulatio coxaeban és az ágyéki gerincet."
+        "origin": "Az atlas és C3–C6 processus transversusai (m. rectus capitis anterior és lateralis, m. longus capitis); C5–Th3 corpus vertebraei és C3–C5 processus transversusai (m. longus colli).",
+        "insertion": "Az os occipitale pars basilarisa (m. rectus capitis anterior, m. longus capitis), az os occipitale processus jugularisa (m. rectus capitis lateralis); az atlas tuberculum anteriusa, C2–C4 corpus vertebraei és C5–C6 processus transversusai (m. longus colli).",
+        "innervation": "C1–C6 rami anteriores.",
+        "action": "Előrehajlítják a fejet és a nyakat, és oldalra hajlítják őket."
       }
     },
     "pronator_quadratus": {

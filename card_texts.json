@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -1332,14 +1332,14 @@
     "intrinsic_muscle_of_foot": {
       "latinName": "Musculi pedis",
       "en": {
-        "origin": "Calcaneus, tarsal and metatarsal bones, and the plantar aponeurosis.",
+        "origin": "Calcaneus, tarsal and metatarsal bones, and the plantar aponeurosis; the transverse head of adductor hallucis from the plantar ligaments of the third to fifth metatarsophalangeal joints.",
         "insertion": "Phalanges and tendons of the toes.",
         "innervation": "Medial and lateral plantar nerves (sole); deep fibular nerve (dorsum).",
         "action": "Move the toes and support the arches of the foot when standing and walking."
       },
       "hu": {
         "name": "a láb saját izmai",
-        "origin": "Calcaneus, ossa tarsi és ossa metatarsi, valamint az aponeurosis plantaris.",
+        "origin": "Calcaneus, ossa tarsi és ossa metatarsi, valamint az aponeurosis plantaris; a m. adductor hallucis caput transversuma a III–V. metatarsophalangealis ízületek talpi szalagjairól.",
         "insertion": "A lábujjak phalanxai és inai.",
         "innervation": "N. plantaris medialis és lateralis (talp); n. fibularis profundus (dorsum pedis).",
         "action": "Mozgatják a lábujjakat, és álláskor és járáskor támasztják a láb boltozatait."
@@ -1380,14 +1380,14 @@
     "intrinsic_muscle_of_plantar_part_of_foot": {
       "latinName": "Musculi plantae pedis",
       "en": {
-        "origin": "Calcaneus, plantar aponeurosis, and the tarsal and metatarsal bones.",
+        "origin": "Calcaneus, plantar aponeurosis, and the tarsal and metatarsal bones; the transverse head of adductor hallucis from the plantar ligaments of the third to fifth metatarsophalangeal joints.",
         "insertion": "Phalanges of the toes and the flexor digitorum longus tendons.",
         "innervation": "Medial and lateral plantar nerves (S1–S3).",
         "action": "Flex, abduct and adduct the toes; support the arches of the foot."
       },
       "hu": {
         "name": "a talp saját izmai",
-        "origin": "Calcaneus, aponeurosis plantaris, valamint az ossa tarsi és ossa metatarsi.",
+        "origin": "Calcaneus, aponeurosis plantaris, valamint az ossa tarsi és ossa metatarsi; a m. adductor hallucis caput transversuma a III–V. metatarsophalangealis ízületek talpi szalagjairól.",
         "insertion": "A lábujjak phalanxai és a m. flexor digitorum longus inai.",
         "innervation": "N. plantaris medialis és lateralis (S1–S3).",
         "action": "Hajlítják, távolítják és közelítik a lábujjakat; támasztják a láb boltozatait."
@@ -2788,14 +2788,14 @@
     "superficial_muscle_of_posterior_compartment_of_leg": {
       "latinName": "Musculi superficiales compartimenti posterioris cruris",
       "en": {
-        "origin": "Femur above the medial and lateral condyles (gastrocnemius) and the lateral supracondylar line (plantaris); back of the head and upper fibula and the soleal line of the tibia (soleus).",
+        "origin": "Femur just above the medial condyle and the lateral surface of the lateral condyle (gastrocnemius) and the lateral supracondylar line (plantaris); back of the head and upper fibula and the soleal line of the tibia (soleus).",
         "insertion": "Calcaneal tuberosity via the calcaneal (Achilles) tendon.",
         "innervation": "Tibial nerve (S1–S2).",
         "action": "Plantarflex the ankle (push-off, standing on tiptoe); gastrocnemius, weakly helped by plantaris, also flexes the knee; soleus keeps the leg steady over the foot when standing."
       },
       "hu": {
         "name": "a lábszár hátsó rekeszének felületes izmai",
-        "origin": "A femur a condylus medialis és lateralis felett (m. gastrocnemius) és a linea supracondylaris lateralis (m. plantaris); a caput fibulae és a fibula proximalis részének hátsó felszíne és a tibia linea musculi soleije (m. soleus).",
+        "origin": "A femur a condylus medialis felett és a condylus lateralis lateralis felszíne (m. gastrocnemius), valamint a linea supracondylaris lateralis (m. plantaris); a caput fibulae és a fibula proximalis részének hátsó felszíne és a tibia linea musculi soleije (m. soleus).",
         "insertion": "Tuber calcanei, a tendo calcaneuson (Achilles-ín) keresztül.",
         "innervation": "N. tibialis (S1–S2).",
         "action": "Talpi irányba hajlítják a bokát (elrugaszkodás, lábujjhegyre állás); a m. gastrocnemius a m. plantaris gyenge segítségével a térdet is hajlítja; a m. soleus álláskor a lábfej fölött stabilan tartja a lábszárat."
@@ -2980,14 +2980,14 @@
     "thenar_muscle": {
       "latinName": "Musculi thenares",
       "en": {
-        "origin": "Flexor retinaculum and the scaphoid and trapezium.",
+        "origin": "Flexor retinaculum and the scaphoid and trapezium; the deep head of flexor pollicis brevis from the trapezoid, capitate and palmar ligaments of the distal carpal row.",
         "insertion": "First metacarpal and the proximal phalanx of the thumb.",
         "innervation": "Recurrent branch of the median nerve; the deep head of flexor pollicis brevis often by the ulnar nerve.",
         "action": "Abduct, flex and oppose the thumb; form the ball of the thumb."
       },
       "hu": {
         "name": "hüvelykujjpárna izmai",
-        "origin": "Retinaculum musculorum flexorum, valamint az os scaphoideum és az os trapezium.",
+        "origin": "Retinaculum musculorum flexorum, valamint az os scaphoideum és az os trapezium; a m. flexor pollicis brevis caput profunduma az os trapezoideumról, az os capitatumról és a distalis kéztőcsontsor tenyéri szalagjairól.",
         "insertion": "Az első os metacarpi és a hüvelykujj phalanx proximalisa.",
         "innervation": "N. medianus ramus recurrens; a m. flexor pollicis brevis caput profundumát gyakran a n. ulnaris látja el.",
         "action": "Távolítják, hajlítják és szembefordítják a hüvelykujjat; a hüvelykujjpárnát (thenar) alkotják."

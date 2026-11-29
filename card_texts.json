@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -341,16 +341,16 @@
       "latinName": "Musculi dorsi proprii profundi",
       "en": {
         "origin": "Transverse (or mammillary) and spinous processes of the vertebrae; the suboccipital muscles from the atlas (C1) and axis (C2).",
-        "insertion": "Lamina, spinous process or transverse process one or two vertebrae above; the suboccipital muscles on the occipital bone and the atlas.",
-        "innervation": "Posterior rami of the spinal nerves (the lateral intertransversarii by anterior rami); the suboccipital muscles by the suboccipital nerve (C1).",
-        "action": "Stabilize neighboring vertebrae and sense their position; assist extension, side bending and rotation; the suboccipital muscles extend and rotate the head."
+        "insertion": "Lamina, spinous process or transverse process one or two vertebrae above; the levatores costarum on the ribs below; the suboccipital muscles on the occipital bone and the atlas.",
+        "innervation": "Posterior rami of the spinal nerves (the lateral lumbar and the cervical intertransversarii wholly or partly by anterior rami); the suboccipital muscles by the suboccipital nerve (C1).",
+        "action": "Stabilize neighboring vertebrae and sense their position; assist extension, side bending and rotation; the levatores costarum raise the ribs; the suboccipital muscles extend and rotate the head."
       },
       "hu": {
         "name": "mély hátsó gerincizmok",
         "origin": "A csigolyák processus transversusai (vagy processus mamillarisai) és processus spinosusai; a nyakszirt alatti izmok az atlasról (C1) és az axisról (C2).",
-        "insertion": "Az egy-két szinttel feljebb lévő csigolya laminája, processus spinosusa vagy processus transversusa; a nyakszirt alatti izmok az os occipitalén és az atlason.",
-        "innervation": "A nn. spinales rami posteriores (a mm. intertransversarii lateralest a rami anteriores); a nyakszirt alatti izmokat a n. suboccipitalis (C1).",
-        "action": "Stabilizálják a szomszédos csigolyákat és érzékelik helyzetüket; segítik a feszítést, az oldalra hajlítást és a forgatást; a nyakszirt alatti izmok feszítik és forgatják a fejet."
+        "insertion": "Az egy-két szinttel feljebb lévő csigolya laminája, processus spinosusa vagy processus transversusa; a mm. levatores costarum az alattuk lévő bordákon; a nyakszirt alatti izmok az os occipitalén és az atlason.",
+        "innervation": "A nn. spinales rami posteriores (az ágyéki mm. intertransversarii laterales és a nyaki mm. intertransversarii esetében részben vagy egészben a rami anteriores); a nyakszirt alatti izmokat a n. suboccipitalis (C1).",
+        "action": "Stabilizálják a szomszédos csigolyákat és érzékelik helyzetüket; segítik a feszítést, az oldalra hajlítást és a forgatást; a mm. levatores costarum emelik a bordákat; a nyakszirt alatti izmok feszítik és forgatják a fejet."
       }
     },
     "diaphragm": {
@@ -1348,33 +1348,33 @@
     "intrinsic_muscle_of_hand": {
       "latinName": "Musculi manus",
       "en": {
-        "origin": "Flexor retinaculum and the carpal bones on either side of it (scaphoid, trapezium, pisiform and hamate).",
-        "insertion": "Proximal phalanges and metacarpals of the thumb and little finger.",
-        "innervation": "Recurrent branch of the median nerve (thenar muscles); deep branch of the ulnar nerve (hypothenar muscles).",
-        "action": "Abduct, flex and oppose the thumb and little finger for grip and pinch."
+        "origin": "Flexor retinaculum and the carpal bones (thenar and hypothenar muscles); capitate and the second and third metacarpals (adductor pollicis); sides of the metacarpals (interossei); tendons of flexor digitorum profundus (lumbricals).",
+        "insertion": "Proximal phalanges and metacarpals of the thumb and little finger; proximal phalanges and extensor expansions of the fingers (interossei); radial sides of the extensor expansions (lumbricals).",
+        "innervation": "Deep branch of the ulnar nerve for most; recurrent branch of the median nerve for the thenar muscles (the deep head of flexor pollicis brevis often ulnar), and the median nerve for the first two lumbricals (C8–T1).",
+        "action": "Oppose, abduct, adduct and flex the thumb and little finger; spread and close the fingers; flex the metacarpophalangeal and extend the interphalangeal joints, for grip, pinch and fine movements."
       },
       "hu": {
         "name": "a kéz saját izmai",
-        "origin": "Retinaculum musculorum flexorum és a két oldalán lévő ossa carpi (os scaphoideum, os trapezium, os pisiforme és os hamatum).",
-        "insertion": "A hüvelykujj és a kisujj phalanx proximalisai és ossa metacarpi.",
-        "innervation": "N. medianus ramus recurrens (thenar izmok); n. ulnaris ramus profundus (hypothenar izmok).",
-        "action": "Távolítják, hajlítják és szembefordítják a hüvelykujjat és a kisujjat a fogáshoz és csippentéshez."
+        "origin": "A retinaculum musculorum flexorum és az ossa carpi (thenar és hypothenar izmok); az os capitatum és a II–III. os metacarpi (m. adductor pollicis); az ossa metacarpi oldalai (mm. interossei); a m. flexor digitorum profundus inai (mm. lumbricales).",
+        "insertion": "A hüvelykujj és a kisujj phalanx proximalisai és ossa metacarpi; az ujjak phalanx proximalisai és dorsalis aponeurosisai (mm. interossei); a dorsalis aponeurosisok radialis oldala (mm. lumbricales).",
+        "innervation": "A legtöbbet a n. ulnaris ramus profundusa látja el; a thenar izmokat a n. medianus ramus recurrens (a m. flexor pollicis brevis caput profundumát gyakran a n. ulnaris), az első két m. lumbricalist a n. medianus (C8–Th1).",
+        "action": "Szembefordítják, távolítják, közelítik és hajlítják a hüvelykujjat és a kisujjat; széttárják és összezárják az ujjakat; hajlítják a metacarpophalangealis és feszítik az interphalangealis ízületeket a fogáshoz, a csippentéshez és a finom mozgásokhoz."
       }
     },
     "intrinsic_muscle_of_larynx": {
       "latinName": "Musculi laryngis",
       "en": {
         "origin": "Cartilages of the larynx (cricoid, thyroid and arytenoid).",
-        "insertion": "Other laryngeal cartilages and the vocal ligaments.",
+        "insertion": "Other laryngeal cartilages, the vocal ligaments and the epiglottis.",
         "innervation": "Recurrent laryngeal nerve (CN X) for most intrinsic muscles; external branch of the superior laryngeal nerve (CN X) for the cricothyroid muscle.",
-        "action": "Open, close, tense and relax the vocal folds for breathing, airway protection and voice."
+        "action": "Open, close, tense and relax the vocal folds and narrow the laryngeal inlet, for breathing, airway protection and voice."
       },
       "hu": {
         "name": "a gége saját izmai",
         "origin": "A larynx porcai (cartilago cricoidea, thyroidea és arytenoidea).",
-        "insertion": "A larynx többi porca és a ligg. vocalia.",
+        "insertion": "A larynx többi porca, a ligg. vocalia és az epiglottis.",
         "innervation": "N. laryngeus recurrens (X. agyideg) a legtöbb saját gégeizomhoz; a m. cricothyroideust a n. laryngeus superior ramus externusa (X. agyideg) idegzi be.",
-        "action": "Nyitják, zárják, feszítik és lazítják a plicae vocalest a légzéshez, a légút védelméhez és a hangképzéshez."
+        "action": "Nyitják, zárják, feszítik és lazítják a plicae vocalest, és szűkítik az aditus laryngist a légzéshez, a légút védelméhez és a hangképzéshez."
       }
     },
     "intrinsic_muscle_of_plantar_part_of_foot": {
@@ -1396,17 +1396,17 @@
     "intrinsic_muscle_of_shoulder": {
       "latinName": "Musculi scapulohumerales",
       "en": {
-        "origin": "Scapula.",
+        "origin": "Scapula; the deltoid also from the lateral third of the clavicle.",
         "insertion": "Humerus.",
         "innervation": "Suprascapular, subscapular and axillary nerves (C5–C7).",
-        "action": "Rotate and adduct the arm and start its abduction; the rotator cuff muscles hold the humeral head in the socket."
+        "action": "Move the arm at the shoulder: the deltoid abducts, flexes and extends it and supraspinatus starts abduction; infraspinatus and teres minor rotate it laterally, subscapularis and teres major medially, and teres major also adducts it; the rotator cuff muscles hold the humeral head in the socket."
       },
       "hu": {
         "name": "a váll saját izmai",
-        "origin": "Scapula.",
+        "origin": "Scapula; a m. deltoideus a clavicula lateralis harmadáról is ered.",
         "insertion": "Humerus.",
         "innervation": "N. suprascapularis, n. subscapularis és n. axillaris (C5–C7).",
-        "action": "Forgatják és közelítik a kart, és megkezdik a távolítását; a rotátorköpeny izmai a cavitas glenoidalisban tartják a caput humerit."
+        "action": "Mozgatják a kart a vállízületben: a m. deltoideus távolítja, hajlítja és feszíti, a m. supraspinatus megkezdi a távolítást; a m. infraspinatus és a m. teres minor kifelé, a m. subscapularis és a m. teres major befelé forgatja, a m. teres major közelíti is; a rotátorköpeny izmai a cavitas glenoidalisban tartják a caput humerit."
       }
     },
     "lateral_crico_arytenoid": {
@@ -1908,17 +1908,17 @@
     "pectoral_muscle": {
       "latinName": "Musculi pectorales",
       "en": {
-        "origin": "Ribs 3–5 (pectoralis minor) and the junction of the first rib and its costal cartilage (subclavius).",
-        "insertion": "Coracoid process of the scapula (pectoralis minor) and the underside of the clavicle (subclavius).",
-        "innervation": "Medial pectoral nerve (C8–T1) and the nerve to subclavius (C5–C6).",
-        "action": "Draw the scapula forward and down and anchor the clavicle, steadying the shoulder girdle."
+        "origin": "Clavicle, sternum, upper six costal cartilages and the aponeurosis of the external oblique (pectoralis major); ribs 3–5 (pectoralis minor); junction of the first rib and its costal cartilage (subclavius).",
+        "insertion": "Lateral lip of the intertubercular sulcus of the humerus (pectoralis major), coracoid process of the scapula (pectoralis minor) and the underside of the clavicle (subclavius).",
+        "innervation": "Medial and lateral pectoral nerves (C5–T1); nerve to subclavius (C5–C6).",
+        "action": "Adduct and medially rotate the arm (pectoralis major); draw the scapula forward and down and anchor the clavicle, steadying the shoulder girdle."
       },
       "hu": {
         "name": "mellizmok",
-        "origin": "A 3–5. borda (m. pectoralis minor), valamint az első borda és cartilago costalisának találkozása (m. subclavius).",
-        "insertion": "A scapula processus coracoideusa (m. pectoralis minor) és a clavicula alsó felszíne (m. subclavius).",
-        "innervation": "N. pectoralis medialis (C8–Th1) és n. subclavius (C5–C6).",
-        "action": "Előre és lefelé húzzák a scapulát és rögzítik a claviculát, stabilizálva a vállövet."
+        "origin": "A clavicula, a sternum, a felső hat cartilago costalis és a m. obliquus externus abdominis aponeurosisa (m. pectoralis major); a 3–5. borda (m. pectoralis minor); az első borda és cartilago costalisának találkozása (m. subclavius).",
+        "insertion": "A humerus crista tuberculi majorisa (m. pectoralis major), a scapula processus coracoideusa (m. pectoralis minor) és a clavicula alsó felszíne (m. subclavius).",
+        "innervation": "N. pectoralis medialis és lateralis (C5–Th1); n. subclavius (C5–C6).",
+        "action": "Közelítik és befelé forgatják a kart (m. pectoralis major); előre és lefelé húzzák a scapulát és rögzítik a claviculát, stabilizálva a vállövet."
       }
     },
     "pectoralis_minor": {
@@ -2054,31 +2054,31 @@
       "en": {
         "origin": "Sacrum, iliac crest, vertebrae and ribs.",
         "insertion": "Vertebrae, ribs and the skull.",
-        "innervation": "Posterior rami of the spinal nerves.",
+        "innervation": "Posterior rami of the spinal nerves (some intertransversarii by anterior rami).",
         "action": "Extend, bend and rotate the vertebral column and head; maintain upright posture."
       },
       "hu": {
         "name": "hátsó gerincizmok",
         "origin": "Os sacrum, crista iliaca, csigolyák és bordák.",
         "insertion": "Csigolyák, bordák és a koponya.",
-        "innervation": "A nn. spinales rami posteriores.",
+        "innervation": "A nn. spinales rami posteriores (egyes mm. intertransversarii esetében a rami anteriores).",
         "action": "Feszítik, hajlítják és forgatják a columna vertebralist és a fejet; fenntartják az egyenes testtartást."
       }
     },
     "prevertebral_muscle": {
       "latinName": "Musculi prevertebrales",
       "en": {
-        "origin": "Atlas and the transverse processes of C3–C6 (rectus capitis anterior and lateralis, longus capitis); bodies and transverse processes of T12–L5 (psoas major).",
-        "insertion": "Basilar part of the occipital bone (rectus capitis anterior and longus capitis), jugular process of the occipital bone (rectus capitis lateralis) and lesser trochanter of the femur (psoas major).",
-        "innervation": "Anterior rami of C1–C3 (neck muscles) and L1–L3 (psoas major).",
-        "action": "Flex the head and upper neck and bend the head to the side; psoas major flexes the thigh at the hip and the lumbar spine."
+        "origin": "Atlas and the transverse processes of C3–C6 (rectus capitis anterior and lateralis, longus capitis); bodies of C5–T3 and transverse processes of C3–C5 (longus colli); bodies of T12–L5 and transverse processes of L1–L5 (psoas major).",
+        "insertion": "Basilar part of the occipital bone (rectus capitis anterior and longus capitis), jugular process of the occipital bone (rectus capitis lateralis), the anterior tubercle of the atlas, the bodies of C2–C4 and the transverse processes of C5–C6 (longus colli), and the lesser trochanter of the femur (psoas major).",
+        "innervation": "Anterior rami of C1–C6 (neck muscles) and L1–L3 (psoas major).",
+        "action": "Flex the head and neck and bend them to the side; psoas major flexes the thigh at the hip and the lumbar spine."
       },
       "hu": {
         "name": "gerinc előtti izmok",
-        "origin": "Az atlas és C3–C6 processus transversusai (m. rectus capitis anterior és lateralis, m. longus capitis); Th12–L5 corpus vertebraei és processus transversusai (m. psoas major).",
-        "insertion": "Az os occipitale pars basilarisa (m. rectus capitis anterior, m. longus capitis), az os occipitale processus jugularisa (m. rectus capitis lateralis) és a femur trochanter minorja (m. psoas major).",
-        "innervation": "C1–C3 (nyakizmok) és L1–L3 (m. psoas major) rami anteriores.",
-        "action": "Előrehajlítják a fejet és a felső nyakat, és oldalra hajlítják a fejet; a m. psoas major hajlítja a combot az articulatio coxaeban és az ágyéki gerincet."
+        "origin": "Az atlas és C3–C6 processus transversusai (m. rectus capitis anterior és lateralis, m. longus capitis); C5–Th3 corpus vertebraei és C3–C5 processus transversusai (m. longus colli); Th12–L5 corpus vertebraei és L1–L5 processus transversusai (m. psoas major).",
+        "insertion": "Az os occipitale pars basilarisa (m. rectus capitis anterior, m. longus capitis), az os occipitale processus jugularisa (m. rectus capitis lateralis), az atlas tuberculum anteriusa, C2–C4 corpus vertebraei és C5–C6 processus transversusai (m. longus colli), valamint a femur trochanter minorja (m. psoas major).",
+        "innervation": "C1–C6 (nyakizmok) és L1–L3 (m. psoas major) rami anteriores.",
+        "action": "Előrehajlítják a fejet és a nyakat, és oldalra hajlítják őket; a m. psoas major hajlítja a combot az articulatio coxaeban és az ágyéki gerincet."
       }
     },
     "pronator_quadratus": {
@@ -2740,17 +2740,17 @@
     "superficial_muscle_of_anterior_compartment_of_forearm": {
       "latinName": "Musculi superficiales compartimenti anterioris antebrachii",
       "en": {
-        "origin": "Medial epicondyle of the humerus (common flexor tendon); flexor digitorum superficialis also from the ulna and radius.",
-        "insertion": "Base of the second metacarpal (flexor carpi radialis), palmar aponeurosis (palmaris longus) and the middle phalanges of the fingers (flexor digitorum superficialis).",
-        "innervation": "Median nerve (C6–T1).",
-        "action": "Flex the wrist and flex the fingers at the proximal interphalangeal joints; flexor carpi radialis also abducts the wrist."
+        "origin": "Medial epicondyle of the humerus (common flexor tendon); pronator teres also from the coronoid process of the ulna, flexor carpi ulnaris from the olecranon and the posterior border of the ulna, and flexor digitorum superficialis from the ulna and radius.",
+        "insertion": "Lateral surface of the radius (pronator teres), base of the second metacarpal (flexor carpi radialis), palmar aponeurosis (palmaris longus), middle phalanges of the fingers (flexor digitorum superficialis), and the pisiform and through its ligaments the hook of the hamate and base of the fifth metacarpal (flexor carpi ulnaris).",
+        "innervation": "Median nerve (C6–T1); flexor carpi ulnaris by the ulnar nerve (C7–T1).",
+        "action": "Flex the wrist and flex the fingers at the proximal interphalangeal joints; pronator teres pronates the forearm; flexor carpi radialis abducts and flexor carpi ulnaris adducts the wrist."
       },
       "hu": {
         "name": "az alkar elülső rekeszének felületes izmai",
-        "origin": "A humerus epicondylus medialisa (közös flexor ín); a m. flexor digitorum superficialis az ulnáról és a radiusról is ered.",
-        "insertion": "A második os metacarpi basisa (m. flexor carpi radialis), aponeurosis palmaris (m. palmaris longus) és az ujjak phalanx mediái (m. flexor digitorum superficialis).",
-        "innervation": "N. medianus (C6–Th1).",
-        "action": "Hajlítják a csuklót és az ujjakat a proximalis interphalangealis ízületekben; a m. flexor carpi radialis a csuklót távolítja is."
+        "origin": "A humerus epicondylus medialisa (közös flexor ín); a m. pronator teres az ulna processus coronoideusáról, a m. flexor carpi ulnaris az olecranonról és az ulna margo posteriorjáról, a m. flexor digitorum superficialis az ulnáról és a radiusról is ered.",
+        "insertion": "A radius lateralis felszíne (m. pronator teres), a második os metacarpi basisa (m. flexor carpi radialis), az aponeurosis palmaris (m. palmaris longus), az ujjak phalanx mediái (m. flexor digitorum superficialis), valamint az os pisiforme, és szalagjain keresztül a hamulus ossis hamati és az ötödik os metacarpi basisa (m. flexor carpi ulnaris).",
+        "innervation": "N. medianus (C6–Th1); a m. flexor carpi ulnarist a n. ulnaris (C7–Th1) látja el.",
+        "action": "Hajlítják a csuklót és az ujjakat a proximalis interphalangealis ízületekben; a m. pronator teres befelé forgatja (pronálja) az alkart; a m. flexor carpi radialis távolítja, a m. flexor carpi ulnaris közelíti a csuklót."
       }
     },
     "superficial_muscle_of_neck": {
@@ -2788,17 +2788,17 @@
     "superficial_muscle_of_posterior_compartment_of_leg": {
       "latinName": "Musculi superficiales compartimenti posterioris cruris",
       "en": {
-        "origin": "Back of the head and upper fibula and the soleal line of the tibia (soleus); lateral supracondylar line of the femur (plantaris).",
+        "origin": "Femur above the medial and lateral condyles (gastrocnemius) and the lateral supracondylar line (plantaris); back of the head and upper fibula and the soleal line of the tibia (soleus).",
         "insertion": "Calcaneal tuberosity via the calcaneal (Achilles) tendon.",
         "innervation": "Tibial nerve (S1–S2).",
-        "action": "Plantarflex the ankle (push-off, standing on tiptoe); soleus keeps the leg steady over the foot when standing."
+        "action": "Plantarflex the ankle (push-off, standing on tiptoe); gastrocnemius, weakly helped by plantaris, also flexes the knee; soleus keeps the leg steady over the foot when standing."
       },
       "hu": {
         "name": "a lábszár hátsó rekeszének felületes izmai",
-        "origin": "A caput fibulae és a fibula proximalis részének hátsó felszíne és a tibia linea musculi soleije (m. soleus); a femur linea supracondylaris lateralisa (m. plantaris).",
+        "origin": "A femur a condylus medialis és lateralis felett (m. gastrocnemius) és a linea supracondylaris lateralis (m. plantaris); a caput fibulae és a fibula proximalis részének hátsó felszíne és a tibia linea musculi soleije (m. soleus).",
         "insertion": "Tuber calcanei, a tendo calcaneuson (Achilles-ín) keresztül.",
         "innervation": "N. tibialis (S1–S2).",
-        "action": "Talpi irányba hajlítják a bokát (elrugaszkodás, lábujjhegyre állás); a m. soleus álláskor a lábfej fölött stabilan tartja a lábszárat."
+        "action": "Talpi irányba hajlítják a bokát (elrugaszkodás, lábujjhegyre állás); a m. gastrocnemius a m. plantaris gyenge segítségével a térdet is hajlítja; a m. soleus álláskor a lábfej fölött stabilan tartja a lábszárat."
       }
     },
     "superficial_postvertebral_muscle": {

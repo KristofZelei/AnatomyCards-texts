@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -8705,6 +8705,54 @@
         "action": "Hajlítja a nagylábujjat az articulatio metatarsophalangeában."
       }
     },
+    "descending_part_of_trapezius": {
+      "latinName": "Pars descendens musculi trapezii",
+      "en": {
+        "origin": "Medial third of the superior nuchal line, the external occipital protuberance and the ligamentum nuchae.",
+        "insertion": "Posterior border of the lateral third of the clavicle.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Elevates the scapula and, with the ascending part, turns the glenoid cavity upward. With the shoulder fixed, both sides extend the head and neck; one side bends them to its own side and turns the face to the opposite side."
+      },
+      "hu": {
+        "name": "a csuklyásizom leszálló része",
+        "origin": "A linea nuchae superior medialis harmada, a protuberantia occipitalis externa és a lig. nuchae.",
+        "insertion": "A clavicula lateralis harmadának hátsó széle.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Emeli a scapulát, és a felszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon. Rögzített vállnál a két oldal együtt hátrafeszíti a fejet és a nyakat; az egyik oldal a saját oldalára hajlítja őket, és az arcot az ellenkező oldalra fordítja."
+      }
+    },
+    "descending_part_of_right_trapezius": {
+      "latinName": "Pars descendens musculi trapezii",
+      "en": {
+        "origin": "Medial third of the superior nuchal line, the external occipital protuberance and the ligamentum nuchae.",
+        "insertion": "Posterior border of the lateral third of the clavicle.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Elevates the scapula and, with the ascending part, turns the glenoid cavity upward. With the shoulder fixed, both sides extend the head and neck; one side bends them to its own side and turns the face to the opposite side."
+      },
+      "hu": {
+        "name": "a csuklyásizom jobb oldali leszálló része",
+        "origin": "A linea nuchae superior medialis harmada, a protuberantia occipitalis externa és a lig. nuchae.",
+        "insertion": "A clavicula lateralis harmadának hátsó széle.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Emeli a scapulát, és a felszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon. Rögzített vállnál a két oldal együtt hátrafeszíti a fejet és a nyakat; az egyik oldal a saját oldalára hajlítja őket, és az arcot az ellenkező oldalra fordítja."
+      }
+    },
+    "descending_part_of_left_trapezius": {
+      "latinName": "Pars descendens musculi trapezii",
+      "en": {
+        "origin": "Medial third of the superior nuchal line, the external occipital protuberance and the ligamentum nuchae.",
+        "insertion": "Posterior border of the lateral third of the clavicle.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Elevates the scapula and, with the ascending part, turns the glenoid cavity upward. With the shoulder fixed, both sides extend the head and neck; one side bends them to its own side and turns the face to the opposite side."
+      },
+      "hu": {
+        "name": "a csuklyásizom bal oldali leszálló része",
+        "origin": "A linea nuchae superior medialis harmada, a protuberantia occipitalis externa és a lig. nuchae.",
+        "insertion": "A clavicula lateralis harmadának hátsó széle.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Emeli a scapulát, és a felszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon. Rögzített vállnál a két oldal együtt hátrafeszíti a fejet és a nyakat; az egyik oldal a saját oldalára hajlítja őket, és az arcot az ellenkező oldalra fordítja."
+      }
+    },
     "transverse_part_of_trapezius": {
       "latinName": "Pars transversa musculi trapezii",
       "en": {
@@ -8751,6 +8799,54 @@
         "insertion": "Az acromion medialis széle és a spina scapulae felső ajka.",
         "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
         "action": "A lapockát a gerinc felé húzza."
+      }
+    },
+    "ascending_part_of_trapezius": {
+      "latinName": "Pars ascendens musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the fourth to twelfth thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Tubercle at the medial end of the spine of the scapula, through an aponeurosis that glides over the triangular area there.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Depresses the scapula and, with the descending part, turns the glenoid cavity upward."
+      },
+      "hu": {
+        "name": "a csuklyásizom felszálló része",
+        "origin": "A Th4–Th12 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "A spina scapulae medialis végén lévő tuberculum; az ide futó aponeurosis az ottani háromszögletű felszínen csúszik.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Süllyeszti a scapulát, és a leszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon."
+      }
+    },
+    "ascending_part_of_right_trapezius": {
+      "latinName": "Pars ascendens musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the fourth to twelfth thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Tubercle at the medial end of the spine of the scapula, through an aponeurosis that glides over the triangular area there.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Depresses the scapula and, with the descending part, turns the glenoid cavity upward."
+      },
+      "hu": {
+        "name": "a csuklyásizom jobb oldali felszálló része",
+        "origin": "A Th4–Th12 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "A spina scapulae medialis végén lévő tuberculum; az ide futó aponeurosis az ottani háromszögletű felszínen csúszik.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Süllyeszti a scapulát, és a leszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon."
+      }
+    },
+    "ascending_part_of_left_trapezius": {
+      "latinName": "Pars ascendens musculi trapezii",
+      "en": {
+        "origin": "Spinous processes of the fourth to twelfth thoracic vertebrae and the supraspinous ligament.",
+        "insertion": "Tubercle at the medial end of the spine of the scapula, through an aponeurosis that glides over the triangular area there.",
+        "innervation": "Accessory nerve (CN XI), with sensory fibres from C3–C4.",
+        "action": "Depresses the scapula and, with the descending part, turns the glenoid cavity upward."
+      },
+      "hu": {
+        "name": "a csuklyásizom bal oldali felszálló része",
+        "origin": "A Th4–Th12 csigolyák processus spinosusai és a lig. supraspinale.",
+        "insertion": "A spina scapulae medialis végén lévő tuberculum; az ide futó aponeurosis az ottani háromszögletű felszínen csúszik.",
+        "innervation": "N. accessorius (XI. agyideg), a C3–C4 felől érkező érző rostokkal.",
+        "action": "Süllyeszti a scapulát, és a leszálló résszel együtt úgy forgatja, hogy a cavitas glenoidalis felfelé forduljon."
       }
     },
     "pubococcygeus": {

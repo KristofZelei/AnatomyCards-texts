@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -1911,14 +1911,14 @@
         "origin": "Clavicle, sternum, upper six costal cartilages and the aponeurosis of the external oblique (pectoralis major); ribs 3–5 (pectoralis minor); junction of the first rib and its costal cartilage (subclavius).",
         "insertion": "Lateral lip of the intertubercular sulcus of the humerus (pectoralis major), coracoid process of the scapula (pectoralis minor) and the underside of the clavicle (subclavius).",
         "innervation": "Medial and lateral pectoral nerves (C5–T1); nerve to subclavius (C5–C6).",
-        "action": "Adduct and medially rotate the arm (pectoralis major); draw the scapula forward and down and anchor the clavicle, steadying the shoulder girdle."
+        "action": "Adduct and medially rotate the arm, and flex it (pectoralis major, clavicular part); draw the scapula forward and down and anchor the clavicle, steadying the shoulder girdle."
       },
       "hu": {
         "name": "mellizmok",
         "origin": "A clavicula, a sternum, a felső hat cartilago costalis és a m. obliquus externus abdominis aponeurosisa (m. pectoralis major); a 3–5. borda (m. pectoralis minor); az első borda és cartilago costalisának találkozása (m. subclavius).",
         "insertion": "A humerus crista tuberculi majorisa (m. pectoralis major), a scapula processus coracoideusa (m. pectoralis minor) és a clavicula alsó felszíne (m. subclavius).",
         "innervation": "N. pectoralis medialis és lateralis (C5–Th1); n. subclavius (C5–C6).",
-        "action": "Közelítik és befelé forgatják a kart (m. pectoralis major); előre és lefelé húzzák a scapulát és rögzítik a claviculát, stabilizálva a vállövet."
+        "action": "Közelítik és befelé forgatják a kart, valamint hajlítják (m. pectoralis major, pars clavicularis); előre és lefelé húzzák a scapulát és rögzítik a claviculát, stabilizálva a vállövet."
       }
     },
     "pectoralis_minor": {

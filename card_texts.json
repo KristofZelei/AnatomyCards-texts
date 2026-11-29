@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -209,6 +209,22 @@
         "action": "Hajlítja a könyököt, legerősebben az alkar pronatio és supinatio közötti középhelyzetében."
       }
     },
+    "buccinator": {
+      "latinName": "Musculus buccinator",
+      "en": {
+        "origin": "Outer surfaces of the alveolar processes of the maxilla and mandible opposite the molars, and the pterygomandibular raphe.",
+        "insertion": "Modiolus at the corner of the mouth, continuing into orbicularis oris of both lips.",
+        "innervation": "Buccal branch of the facial nerve (CN VII).",
+        "action": "Presses the cheek against the teeth, keeping food between them while chewing; blows air out of the distended cheeks."
+      },
+      "hu": {
+        "name": "trombitásizom",
+        "origin": "A maxilla processus alveolarisának és a mandibula pars alveolarisának külső felszíne az őrlőfogak magasságában, valamint a raphe pterygomandibularis.",
+        "insertion": "A modiolus a szájzugban, és onnan mindkét ajak m. orbicularis orisába folytatódik.",
+        "innervation": "N. facialis ramus buccalis (VII. agyideg).",
+        "action": "A fogakhoz szorítja az arcot, így rágáskor a falat a fogak között marad; kifújja a levegőt a felfújt arcból."
+      }
+    },
     "cervical_rotator": {
       "latinName": "Musculi rotatores cervicis",
       "en": {
@@ -271,6 +287,22 @@
         "insertion": "A humerus medialis felszínének középső harmada.",
         "innervation": "N. musculocutaneus (C5–C7).",
         "action": "Hajlítja és közelíti a kart az articulatio humeriban."
+      }
+    },
+    "corrugator_supercilii": {
+      "latinName": "Musculus corrugator supercilii",
+      "en": {
+        "origin": "Medial end of the superciliary arch of the frontal bone.",
+        "insertion": "Skin above the middle of the supraorbital margin.",
+        "innervation": "Temporal branches of the facial nerve (CN VII).",
+        "action": "Draws the eyebrows down and medially, making vertical wrinkles between them, as in frowning and against bright light."
+      },
+      "hu": {
+        "name": "szemöldökráncoló izom",
+        "origin": "Az os frontale arcus superciliarisának medialis vége.",
+        "insertion": "A margo supraorbitalis közepe feletti bőr.",
+        "innervation": "N. facialis rami temporales (VII. agyideg).",
+        "action": "Lefelé és befelé húzza a szemöldököt, függőleges ráncokat képezve közöttük, például homlokráncoláskor és erős fényben."
       }
     },
     "deep_extrinsic_muscle_of_shoulder": {
@@ -351,6 +383,54 @@
         "insertion": "Az egy-két szinttel feljebb lévő csigolya laminája, processus spinosusa vagy processus transversusa; a mm. levatores costarum az alattuk lévő bordákon; a nyakszirt alatti izmok az os occipitalén és az atlason.",
         "innervation": "A nn. spinales rami posteriores (az ágyéki mm. intertransversarii laterales és a nyaki mm. intertransversarii esetében részben vagy egészben a rami anteriores); a nyakszirt alatti izmokat a n. suboccipitalis (C1).",
         "action": "Stabilizálják a szomszédos csigolyákat és érzékelik helyzetüket; segítik a feszítést, az oldalra hajlítást és a forgatást; a mm. levatores costarum emelik a bordákat; a nyakszirt alatti izmok feszítik és forgatják a fejet."
+      }
+    },
+    "depressor_anguli_oris": {
+      "latinName": "Musculus depressor anguli oris",
+      "en": {
+        "origin": "Mental tubercle and the oblique line of the mandible, below and lateral to depressor labii inferioris.",
+        "insertion": "Modiolus at the corner of the mouth, blending with orbicularis oris and risorius.",
+        "innervation": "Buccal and marginal mandibular branches of the facial nerve (CN VII).",
+        "action": "Draws the corner of the mouth down and laterally, as in opening the mouth and in sadness."
+      },
+      "hu": {
+        "name": "szájzuglehúzó izom",
+        "origin": "A mandibula tuberculum mentaléja és linea obliquája, a m. depressor labii inferioris alatt és attól lateralisan.",
+        "insertion": "A modiolus a szájzugban, a m. orbicularis orisszal és a m. risoriusszal összefonódva.",
+        "innervation": "N. facialis rami buccales és ramus marginalis mandibulae (VII. agyideg).",
+        "action": "Lefelé és oldalra húzza a szájzugot, például szájnyitáskor és szomorúságban."
+      }
+    },
+    "depressor_labii_inferioris": {
+      "latinName": "Musculus depressor labii inferioris",
+      "en": {
+        "origin": "Oblique line of the mandible, between the symphysis and the mental foramen.",
+        "insertion": "Skin and mucous membrane of the lower lip, blending with its partner and with orbicularis oris.",
+        "innervation": "Marginal mandibular branch of the facial nerve (CN VII).",
+        "action": "Draws the lower lip down and a little laterally, and helps evert it."
+      },
+      "hu": {
+        "name": "alsóajak-lehúzó izom",
+        "origin": "A mandibula linea obliquája a symphysis és a foramen mentale között.",
+        "insertion": "Az alsó ajak bőre és nyálkahártyája, a túloldali izommal és a m. orbicularis orisszal összefonódva.",
+        "innervation": "N. facialis ramus marginalis mandibulae (VII. agyideg).",
+        "action": "Lefelé és kissé oldalra húzza az alsó ajkat, és segít kifordítani."
+      }
+    },
+    "depressor_septi_nasi": {
+      "latinName": "Musculus depressor septi nasi",
+      "en": {
+        "origin": "Maxilla above the central and lateral incisors, and orbicularis oris above the central incisor.",
+        "insertion": "Columella and the mobile part of the nasal septum.",
+        "innervation": "Buccal branch of the facial nerve (CN VII), sometimes also the zygomatic branch.",
+        "action": "Pulls the nasal septum and the tip of the nose down; with the alar part of nasalis, widens the nostril."
+      },
+      "hu": {
+        "name": "orrsövénylehúzó izom",
+        "origin": "A maxilla a középső és oldalsó metszőfogak felett, és a m. orbicularis oris a középső metszőfog felett.",
+        "insertion": "A columella és az orrsövény mozgatható része.",
+        "innervation": "N. facialis ramus buccalis (VII. agyideg), néha a ramus zygomaticus is.",
+        "action": "Lehúzza az orrsövényt és az orrcsúcsot; a m. nasalis pars alarisával tágítja az orrnyílást."
       }
     },
     "diaphragm": {
@@ -913,6 +993,22 @@
         "action": "Hajlítja az ötödik lábujj articulatio metatarsophalangeáját, és feszíti interphalangealis ízületeit."
       }
     },
+    "frontalis": {
+      "latinName": "Venter frontalis musculi occipitofrontalis",
+      "en": {
+        "origin": "Epicranial aponeurosis, in front of the coronal suture; it has no bony attachment.",
+        "insertion": "Skin and superficial fascia of the eyebrows, blending with procerus, corrugator supercilii and orbicularis oculi.",
+        "innervation": "Temporal branches of the facial nerve (CN VII).",
+        "action": "Raises the eyebrows; acting from below, draws the scalp forward and wrinkles the forehead transversely."
+      },
+      "hu": {
+        "name": "homlokizom",
+        "origin": "Az aponeurosis epicranialis a sutura coronalis előtt; csonton nem ered.",
+        "insertion": "A szemöldök bőre és felületes fasciája, a m. procerus, a m. corrugator supercilii és a m. orbicularis oculi rostjaival összefonódva.",
+        "innervation": "N. facialis rami temporales (VII. agyideg).",
+        "action": "Emeli a szemöldököt; alulról működve előrehúzza a fejbőrt, és harántráncokba szedi a homlokot."
+      }
+    },
     "gemellus": {
       "latinName": "Musculi gemelli",
       "en": {
@@ -1457,6 +1553,54 @@
         "action": "Távolítja (kifelé fordítja) a szemet."
       }
     },
+    "levator_anguli_oris": {
+      "latinName": "Musculus levator anguli oris",
+      "en": {
+        "origin": "Canine fossa of the maxilla, just below the infraorbital foramen.",
+        "insertion": "Modiolus at the corner of the mouth, blending with zygomaticus major, depressor anguli oris and orbicularis oris.",
+        "innervation": "Zygomatic and buccal branches of the facial nerve (CN VII).",
+        "action": "Raises the corner of the mouth in smiling and shapes the nasolabial furrow."
+      },
+      "hu": {
+        "name": "szájzugemelő izom",
+        "origin": "A maxilla fossa caninája, közvetlenül a foramen infraorbitale alatt.",
+        "insertion": "A modiolus a szájzugban, a m. zygomaticus majorral, a m. depressor anguli orisszal és a m. orbicularis orisszal összefonódva.",
+        "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
+        "action": "Mosolygáskor emeli a szájzugot, és formálja a sulcus nasolabialist."
+      }
+    },
+    "levator_labii_superioris": {
+      "latinName": "Musculus levator labii superioris",
+      "en": {
+        "origin": "Maxilla and zygomatic bone, at the lower margin of the orbit above the infraorbital foramen.",
+        "insertion": "Muscle of the upper lip, between levator labii superioris alaeque nasi and zygomaticus minor.",
+        "innervation": "Zygomatic and buccal branches of the facial nerve (CN VII).",
+        "action": "Raises and everts the upper lip."
+      },
+      "hu": {
+        "name": "felsőajak-emelő izom",
+        "origin": "A maxilla és az os zygomaticum az orbita alsó szélén, a foramen infraorbitale felett.",
+        "insertion": "A felső ajak izomzata, a m. levator labii superioris alaeque nasi és a m. zygomaticus minor között.",
+        "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
+        "action": "Emeli és kifordítja a felső ajkat."
+      }
+    },
+    "levator_labii_superioris_alaeque_nasi": {
+      "latinName": "Musculus levator labii superioris alaeque nasi",
+      "en": {
+        "origin": "Upper part of the frontal process of the maxilla.",
+        "insertion": "Medial slip: major alar cartilage and the skin of the ala of the nose. Lateral slip: lateral part of the upper lip.",
+        "innervation": "Zygomatic and buccal branches of the facial nerve (CN VII).",
+        "action": "Raises and everts the upper lip and widens the nostril."
+      },
+      "hu": {
+        "name": "felsőajak- és orrszárnyemelő izom",
+        "origin": "A maxilla processus frontalisának felső része.",
+        "insertion": "Medialis nyalábja: a cartilago alaris major és az orrszárny bőre. Lateralis nyalábja: a felső ajak lateralis része.",
+        "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
+        "action": "Emeli és kifordítja a felső ajkat, és tágítja az orrnyílást."
+      }
+    },
     "levator_palpebrae_superioris": {
       "latinName": "Musculus levator palpebrae superioris",
       "en": {
@@ -1649,6 +1793,22 @@
         "action": "Stabilizálja az ágyéki gerincet, és segít oldalra hajlítani."
       }
     },
+    "medial_pterygoid": {
+      "latinName": "Musculus pterygoideus medialis",
+      "en": {
+        "origin": "Deep head: medial surface of the lateral pterygoid plate. Superficial head: maxillary tuberosity and the pyramidal process of the palatine bone.",
+        "insertion": "Medial surface of the ramus and angle of the mandible.",
+        "innervation": "Nerve to medial pterygoid from the mandibular nerve (CN V3).",
+        "action": "Helps elevate the mandible; with the lateral pterygoid, protrudes it; alternating sides grind the teeth from side to side."
+      },
+      "hu": {
+        "name": "belső szárnyizom",
+        "origin": "Mély fej: a lamina lateralis processus pterygoidei medialis felszíne. Felületes fej: a tuber maxillae és az os palatinum processus pyramidalisa.",
+        "insertion": "A mandibula ramusának és szögletének medialis felszíne.",
+        "innervation": "A n. pterygoideus medialis a n. mandibularisból (V3).",
+        "action": "Segít emelni a mandibulát; a m. pterygoideus lateralisszal előretolja; a két oldal váltakozó működése oldalirányú őrlőmozgást végez."
+      }
+    },
     "medial_rectus": {
       "latinName": "Musculus rectus medialis",
       "en": {
@@ -1663,6 +1823,22 @@
         "insertion": "A medialis sclera, közvetlenül a cornea mögött.",
         "innervation": "A n. oculomotorius (III. agyideg) ramus inferiorja.",
         "action": "Közelíti (befelé fordítja) a szemet."
+      }
+    },
+    "mentalis": {
+      "latinName": "Musculus mentalis",
+      "en": {
+        "origin": "Incisive fossa of the mandible.",
+        "insertion": "Skin of the chin.",
+        "innervation": "Marginal mandibular branch of the facial nerve (CN VII).",
+        "action": "Raises and wrinkles the skin of the chin and pushes the lower lip up and out, as in drinking and pouting."
+      },
+      "hu": {
+        "name": "állizom",
+        "origin": "A mandibula fossa incisivája.",
+        "insertion": "Az áll bőre.",
+        "innervation": "N. facialis ramus marginalis mandibulae (VII. agyideg).",
+        "action": "Emeli és ráncolja az áll bőrét, felfelé és előre tolja az alsó ajkat, például iváskor és duzzogáskor."
       }
     },
     "middle_pharyngeal_constrictor": {
@@ -1695,6 +1871,22 @@
         "insertion": "Raphe mylohyoidea és az os hyoideum corpusa.",
         "innervation": "N. mylohyoideus (V3).",
         "action": "A szájfenéket alkotja; nyeléskor emeli az os hyoideumot és a nyelvet; lehúzza a mandibulát."
+      }
+    },
+    "nasalis": {
+      "latinName": "Musculus nasalis",
+      "en": {
+        "origin": "Maxilla: transverse part above and lateral to the incisive fossa; alar part above the lateral incisor and canine.",
+        "insertion": "Transverse part: aponeurosis over the bridge of the nose, joining its partner. Alar part: skin of the ala and the mobile septum.",
+        "innervation": "Buccal branch of the facial nerve (CN VII), sometimes also the zygomatic branch.",
+        "action": "Transverse part narrows the nasal aperture; alar part draws the ala down and laterally, widening the nostril."
+      },
+      "hu": {
+        "name": "orrizom",
+        "origin": "Maxilla: a pars transversa a fossa incisiva felett és attól lateralisan; a pars alaris a második metszőfog és a szemfog felett.",
+        "insertion": "Pars transversa: az orrhát aponeurosisa, ahol a túloldalival egyesül. Pars alaris: az orrszárny bőre és a mozgatható orrsövény.",
+        "innervation": "N. facialis ramus buccalis (VII. agyideg), néha a ramus zygomaticus is.",
+        "action": "A pars transversa szűkíti az orrnyílást; a pars alaris lefelé és oldalra húzza az orrszárnyat, tágítva az orrnyílást."
       }
     },
     "oblique_arytenoid": {
@@ -1793,6 +1985,22 @@
         "action": "Kifelé forgatják a combot, és az acetabulumban rögzítik a caput femorist."
       }
     },
+    "occipitalis": {
+      "latinName": "Venter occipitalis musculi occipitofrontalis",
+      "en": {
+        "origin": "Lateral two-thirds of the highest nuchal line of the occipital bone and the mastoid part of the temporal bone.",
+        "insertion": "Epicranial aponeurosis.",
+        "innervation": "Posterior auricular branch of the facial nerve (CN VII).",
+        "action": "Draws the scalp backward; alternating with the frontal part, moves the whole scalp back and forth."
+      },
+      "hu": {
+        "name": "nyakszirtizom",
+        "origin": "Az os occipitale linea nuchae supremájának lateralis kétharmada és az os temporale pars mastoideája.",
+        "insertion": "Az aponeurosis epicranialis.",
+        "innervation": "A n. facialis n. auricularis posteriorja (VII. agyideg).",
+        "action": "Hátrahúzza a fejbőrt; a homloki résszel váltakozva az egész fejbőrt előre-hátra mozgatja."
+      }
+    },
     "omohyoid": {
       "latinName": "Musculus omohyoideus",
       "en": {
@@ -1855,6 +2063,38 @@
         "insertion": "Az első os metacarpi lateralis széle.",
         "innervation": "N. medianus ramus recurrens (C8–Th1).",
         "action": "Szembefordítja a hüvelykujjat, hegyét a többi ujjhoz érintve."
+      }
+    },
+    "orbicularis_oculi": {
+      "latinName": "Musculus orbicularis oculi",
+      "en": {
+        "origin": "Orbital part: nasal part of the frontal bone, frontal process of the maxilla and the medial palpebral ligament. Palpebral part: medial palpebral ligament. Lacrimal part: lacrimal bone.",
+        "insertion": "Orbital part: complete loops around the orbit, back to its origin. Palpebral part: lateral palpebral raphe. Lacrimal part: tarsi of the eyelids near the lacrimal canaliculi, and the lateral palpebral raphe.",
+        "innervation": "Temporal and zygomatic branches of the facial nerve (CN VII).",
+        "action": "Closes the eyelids: the palpebral part gently, as in blinking and sleep; the orbital part tightly, squeezing the eye shut; the lacrimal part helps drain tears."
+      },
+      "hu": {
+        "name": "szemkörüli izom",
+        "origin": "Pars orbitalis: az os frontale pars nasalisa, a maxilla processus frontalisa és a lig. palpebrale mediale. Pars palpebralis: a lig. palpebrale mediale. Pars lacrimalis: az os lacrimale.",
+        "insertion": "Pars orbitalis: teljes körben megkerüli az orbitát, és visszatér az eredéséhez. Pars palpebralis: a raphe palpebralis lateralis. Pars lacrimalis: a szemhéjak tarsusai a canaliculi lacrimales közelében, és a raphe palpebralis lateralis.",
+        "innervation": "N. facialis rami temporales és rami zygomatici (VII. agyideg).",
+        "action": "Zárja a szemhéjakat: a pars palpebralis finoman, pislogáskor és alváskor; a pars orbitalis erősen, összeszorítva; a pars lacrimalis segíti a könny elvezetését."
+      }
+    },
+    "orbicularis_oris": {
+      "latinName": "Musculus orbicularis oris",
+      "en": {
+        "origin": "Modiolus at each corner of the mouth, reinforced by fibres of buccinator, levator and depressor anguli oris and zygomaticus major.",
+        "insertion": "Skin and mucous membrane of the lips; the fibres of the two sides interlace at the midline.",
+        "innervation": "Buccal and marginal mandibular branches of the facial nerve (CN VII).",
+        "action": "Closes the lips, presses them against the teeth, and purses and protrudes them, as in speech, whistling and sucking."
+      },
+      "hu": {
+        "name": "szájkörüli izom",
+        "origin": "A modiolus a száj két zugában, amelyet a m. buccinator, a m. levator és depressor anguli oris és a m. zygomaticus major rostjai erősítenek.",
+        "insertion": "Az ajkak bőre és nyálkahártyája; a két oldal rostjai a középvonalban összefonódnak.",
+        "innervation": "N. facialis rami buccales és ramus marginalis mandibulae (VII. agyideg).",
+        "action": "Zárja az ajkakat, a fogakhoz szorítja, csücsöríti és előretolja őket, például beszédkor, fütyüléskor és szíváskor."
       }
     },
     "palatopharyngeus": {
@@ -2081,6 +2321,22 @@
         "action": "Előrehajlítják a fejet és a nyakat, és oldalra hajlítják őket."
       }
     },
+    "procerus": {
+      "latinName": "Musculus procerus",
+      "en": {
+        "origin": "Fascia over the lower part of the nasal bone and the upper part of the lateral nasal cartilage.",
+        "insertion": "Skin of the lower forehead between the eyebrows (glabella).",
+        "innervation": "Temporal and lower zygomatic branches of the facial nerve (CN VII); a buccal branch may also contribute.",
+        "action": "Draws down the medial ends of the eyebrows, making transverse wrinkles over the bridge of the nose, as in frowning."
+      },
+      "hu": {
+        "name": "orrgyöki izom",
+        "origin": "Az os nasale alsó részének és az oldalsó orrporc felső részének fasciája.",
+        "insertion": "A homlok alsó részének bőre a két szemöldök között (glabella).",
+        "innervation": "N. facialis rami temporales és alsó rami zygomatici (VII. agyideg); egy ramus buccalis is részt vehet benne.",
+        "action": "Lehúzza a szemöldök medialis végét, és harántráncokat képez az orrgyök felett, például homlokráncoláskor."
+      }
+    },
     "pronator_quadratus": {
       "latinName": "Musculus pronator quadratus",
       "en": {
@@ -2223,6 +2479,22 @@
         "insertion": "A scapula margo medialisa, a spina scapulae tövénél.",
         "innervation": "N. dorsalis scapulae (C4–C5).",
         "action": "Hátrahúzza és emeli a scapulát; a mellkasfalhoz szorítja."
+      }
+    },
+    "risorius": {
+      "latinName": "Musculus risorius",
+      "en": {
+        "origin": "Variable: parotid fascia and the fascia over masseter, sometimes the zygomatic arch or the fascia over the mastoid process.",
+        "insertion": "Modiolus at the corner of the mouth.",
+        "innervation": "Buccal branches of the facial nerve (CN VII).",
+        "action": "Pulls the corner of the mouth laterally, as in grinning."
+      },
+      "hu": {
+        "name": "nevetőizom",
+        "origin": "Változó: a fascia parotidea és a m. masseter fasciája, néha az arcus zygomaticus vagy a processus mastoideus fasciája.",
+        "insertion": "A modiolus a szájzugban.",
+        "innervation": "N. facialis rami buccales (VII. agyideg).",
+        "action": "Oldalra húzza a szájzugot, például vigyorgáskor."
       }
     },
     "rotator_muscle": {
@@ -2911,6 +3183,38 @@
         "insertion": "A humerus tuberculum majusának felső faciese.",
         "innervation": "N. suprascapularis (C5–C6).",
         "action": "Megkezdi a kar távolítását; a rotátorköpeny részeként a cavitas glenoidalisban tartja a caput humerit."
+      }
+    },
+    "temporalis": {
+      "latinName": "Musculus temporalis",
+      "en": {
+        "origin": "Floor of the temporal fossa up to the inferior temporal line, and the deep surface of the temporal fascia.",
+        "insertion": "Coronoid process and the anterior border of the ramus of the mandible, almost to the third molar.",
+        "innervation": "Deep temporal nerves from the mandibular nerve (CN V3).",
+        "action": "Elevates the mandible to close the mouth; its posterior fibres retract the mandible; helps in side-to-side grinding."
+      },
+      "hu": {
+        "name": "halántékizom",
+        "origin": "A fossa temporalis alja a linea temporalis inferiorig, és a fascia temporalis mély felszíne.",
+        "insertion": "A mandibula processus coronoideusa és ramusának elülső széle, majdnem a harmadik őrlőfogig.",
+        "innervation": "Nn. temporales profundi a n. mandibularisból (V3).",
+        "action": "Emeli a mandibulát, zárja a szájat; hátsó rostjai hátrahúzzák a mandibulát; részt vesz az oldalirányú őrlőmozgásban."
+      }
+    },
+    "temporoparietalis": {
+      "latinName": "Musculus temporoparietalis",
+      "en": {
+        "origin": "Temporal fascia above and in front of the ear; a thin, variable sheet between frontalis and the auricular muscles.",
+        "insertion": "Lateral border of the epicranial aponeurosis.",
+        "innervation": "Temporal branches of the facial nerve (CN VII).",
+        "action": "Tightens the scalp and helps raise the ear."
+      },
+      "hu": {
+        "name": "halánték–falcsonti izom",
+        "origin": "A fül feletti és előtti fascia temporalis; vékony, változó lemez a m. frontalis és a fülizmok között.",
+        "insertion": "Az aponeurosis epicranialis lateralis széle.",
+        "innervation": "N. facialis rami temporales (VII. agyideg).",
+        "action": "Megfeszíti a fejbőrt, és segít a fül felemelésében."
       }
     },
     "tensor_fasciae_latae": {
@@ -3695,6 +3999,38 @@
         "insertion": "Az epiglottis lateralis széle, a plica aryepiglotticában haladva.",
         "innervation": "N. laryngeus recurrens (n. vagus, X. agyideg).",
         "action": "Szűkíti a gége bemenetét, és nyeléskor segít hátrabillenteni az epiglottist."
+      }
+    },
+    "zygomaticus_major": {
+      "latinName": "Musculus zygomaticus major",
+      "en": {
+        "origin": "Zygomatic bone, just in front of the zygomaticotemporal suture.",
+        "insertion": "Modiolus at the corner of the mouth, blending with levator anguli oris and orbicularis oris.",
+        "innervation": "Zygomatic and buccal branches of the facial nerve (CN VII).",
+        "action": "Draws the corner of the mouth up and laterally, as in laughing."
+      },
+      "hu": {
+        "name": "nagy járomcsonti izom",
+        "origin": "Az os zygomaticum, közvetlenül a sutura zygomaticotemporalis előtt.",
+        "insertion": "A modiolus a szájzugban, a m. levator anguli orisszal és a m. orbicularis orisszal összefonódva.",
+        "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
+        "action": "Felfelé és oldalra húzza a szájzugot, például nevetéskor."
+      }
+    },
+    "zygomaticus_minor": {
+      "latinName": "Musculus zygomaticus minor",
+      "en": {
+        "origin": "Lateral surface of the zygomatic bone, just behind the zygomaticomaxillary suture.",
+        "insertion": "Muscle of the upper lip, lateral to levator labii superioris.",
+        "innervation": "Zygomatic and buccal branches of the facial nerve (CN VII).",
+        "action": "Raises the upper lip, showing the upper teeth, and deepens the nasolabial furrow."
+      },
+      "hu": {
+        "name": "kis járomcsonti izom",
+        "origin": "Az os zygomaticum lateralis felszíne, közvetlenül a sutura zygomaticomaxillaris mögött.",
+        "insertion": "A felső ajak izomzata, a m. levator labii superioristól lateralisan.",
+        "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
+        "action": "Emeli a felső ajkat, szabaddá teszi a felső fogakat, és mélyíti a sulcus nasolabialist."
       }
     }
   }

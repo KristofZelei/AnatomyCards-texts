@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "cards": {
     "abductor_digiti_minimi_of_foot": {
       "latinName": "Musculus abductor digiti minimi pedis",
@@ -4031,6 +4031,118 @@
         "insertion": "A felső ajak izomzata, a m. levator labii superioristól lateralisan.",
         "innervation": "N. facialis rami zygomatici és rami buccales (VII. agyideg).",
         "action": "Emeli a felső ajkat, szabaddá teszi a felső fogakat, és mélyíti a sulcus nasolabialist."
+      }
+    },
+    "ischiocavernosus": {
+      "latinName": "Musculus ischiocavernosus",
+      "en": {
+        "origin": "Medial side of the ischial tuberosity and the ramus of the ischium.",
+        "insertion": "Sides and undersurface of the crus of the clitoris, or of the penis in men.",
+        "innervation": "Perineal nerve, a branch of the pudendal nerve (S2–S4).",
+        "action": "Compresses the crus of the clitoris or penis and helps maintain erection."
+      },
+      "hu": {
+        "name": "ülőcsont–barlangostesti izom",
+        "origin": "A tuber ischiadicum medialis oldala és a ramus ossis ischii.",
+        "insertion": "A crus clitoridis, férfiakban a crus penis oldalai és alsó felszíne.",
+        "innervation": "N. perinealis, a n. pudendus ága (S2–S4).",
+        "action": "Összenyomja a crus clitoridist, illetve a crus penist, és segít fenntartani az erekciót."
+      }
+    },
+    "bulbospongiosus": {
+      "latinName": "Musculus bulbospongiosus",
+      "en": {
+        "origin": "Perineal body; in men also the median raphe under the bulb of the penis.",
+        "insertion": "Corpora cavernosa of the clitoris, passing on either side of the vagina; in men the perineal membrane and the corpora of the penis.",
+        "innervation": "Perineal nerve, a branch of the pudendal nerve (S2–S4).",
+        "action": "In women narrows the vaginal opening and empties the greater vestibular glands; in men empties the urethra. Helps erection in both."
+      },
+      "hu": {
+        "name": "hagyma–szivacsostesti izom",
+        "origin": "Corpus perineale (centrum tendineum perinei); férfiakban a bulbus penis alatti raphe is.",
+        "insertion": "A vagina két oldalán haladva a corpora cavernosa clitoridis; férfiakban a membrana perinei és a corpora cavernosa penis.",
+        "innervation": "N. perinealis, a n. pudendus ága (S2–S4).",
+        "action": "Nőkben szűkíti a vagina bemenetét és kiüríti a glandulae vestibulares majorest; férfiakban kiüríti az urethrát. Mindkét nemben segíti az erekciót."
+      }
+    },
+    "superficial_transverse_perineal": {
+      "latinName": "Musculus transversus perinei superficialis",
+      "en": {
+        "origin": "Medial and front part of the ischial tuberosity.",
+        "insertion": "Perineal body.",
+        "innervation": "Perineal nerve, a branch of the pudendal nerve (S2–S4).",
+        "action": "Steadies the perineal body and so supports the pelvic floor. It is sometimes small or missing."
+      },
+      "hu": {
+        "name": "felületes haránt gátizom",
+        "origin": "A tuber ischiadicum medialis és elülső része.",
+        "insertion": "Corpus perineale (centrum tendineum perinei).",
+        "innervation": "N. perinealis, a n. pudendus ága (S2–S4).",
+        "action": "Rögzíti a corpus perinealét, és ezzel támasztja a medencefeneket. Néha kicsi vagy hiányzik."
+      }
+    },
+    "deep_transverse_perineal": {
+      "latinName": "Musculus transversus perinei profundus",
+      "en": {
+        "origin": "Inner surface of the ramus of the ischium.",
+        "insertion": "Perineal body; in women also the wall of the vagina.",
+        "innervation": "Perineal nerve, a branch of the pudendal nerve (S2–S4).",
+        "action": "Steadies the perineal body and supports the pelvic organs."
+      },
+      "hu": {
+        "name": "mély haránt gátizom",
+        "origin": "A ramus ossis ischii belső felszíne.",
+        "insertion": "Corpus perineale (centrum tendineum perinei); nőkben a vagina fala is.",
+        "innervation": "N. perinealis, a n. pudendus ága (S2–S4).",
+        "action": "Rögzíti a corpus perinealét, és támasztja a medencei szerveket."
+      }
+    },
+    "compressor_urethrae": {
+      "latinName": "Musculus compressor urethrae",
+      "en": {
+        "origin": "Connective tissue near the inner surface of the ischiopubic ramus.",
+        "insertion": "Arches in front of the urethra to join the muscle of the other side.",
+        "innervation": "Perineal branch of the pudendal nerve and direct branches of the sacral plexus (S2–S4).",
+        "action": "Presses the urethra closed from the front, helping to hold urine. Well developed only in women."
+      },
+      "hu": {
+        "name": "húgycsőszorító izom",
+        "origin": "A ramus ischiopubicus belső felszíne melletti kötőszövet.",
+        "insertion": "Az urethra előtt ívben halad, és egyesül a másik oldali izommal.",
+        "innervation": "A n. pudendus perinealis ága és a plexus sacralis közvetlen ágai (S2–S4).",
+        "action": "Elölről összenyomja az urethrát, így segít visszatartani a vizeletet. Csak nőkben fejlett."
+      }
+    },
+    "urethrovaginal_sphincter": {
+      "latinName": "Musculus sphincter urethrovaginalis",
+      "en": {
+        "origin": "Front of the urethra, where the fibres of both sides meet.",
+        "insertion": "Runs back along the sides of the urethra and vagina toward the perineal body.",
+        "innervation": "Perineal branch of the pudendal nerve and direct branches of the sacral plexus (S2–S4).",
+        "action": "Presses the urethra closed and narrows the vagina. Well developed only in women."
+      },
+      "hu": {
+        "name": "húgycső–hüvelyi záróizom",
+        "origin": "Az urethra elülső oldala, ahol a két oldal rostjai találkoznak.",
+        "insertion": "Az urethra és a vagina két oldalán hátrafelé halad a corpus perineale felé.",
+        "innervation": "A n. pudendus perinealis ága és a plexus sacralis közvetlen ágai (S2–S4).",
+        "action": "Összenyomja az urethrát és szűkíti a vaginát. Csak nőkben fejlett."
+      }
+    },
+    "external_urethral_sphincter": {
+      "latinName": "Musculus sphincter urethrae externus",
+      "en": {
+        "origin": "Ring of muscle in the wall of the urethra, with no attachment to bone.",
+        "insertion": "Its fibres circle the urethra; in men mainly the membranous part.",
+        "innervation": "Perineal branch of the pudendal nerve and direct branches of the sacral plexus (S2–S4).",
+        "action": "Closes the urethra voluntarily and holds urine; relaxes during urination."
+      },
+      "hu": {
+        "name": "külső húgycsőzáró izom",
+        "origin": "Izomgyűrű az urethra falában, csontos eredés nélkül.",
+        "insertion": "Rostjai körülveszik az urethrát; férfiakban főként a pars membranaceát.",
+        "innervation": "A n. pudendus perinealis ága és a plexus sacralis közvetlen ágai (S2–S4).",
+        "action": "Akaratlagosan zárja az urethrát és visszatartja a vizeletet; vizeléskor elernyed."
       }
     }
   }
